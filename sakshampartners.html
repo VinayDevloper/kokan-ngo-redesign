@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kokan NGO |ngo for environment</title>
+  <link rel="icon" type="image/png" href="assets/images/header/cropped-Logo-1.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/sakshampartners.css">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    /* Ensure shared header & footer stay consistent over page-specific CSS */
+    .subpage-content { min-height: 55vh; }
+    .subpage-content img { max-width: 100%; height: auto; }
+  </style>
+</head>
+<body>
+<!-- Header -->
+  <header class="site-header">
+    <!-- Top Utility Bar -->
+    <div class="top-bar">
+      <div class="container top-bar-inner">
+        <div class="top-left">
+          <span class="top-phone">
+            <i class="fa-solid fa-phone"></i>
+            <a href="tel:+9102249737396">+91-022 4973 7396</a>
+          </span>
+          <span class="top-sep">|</span>
+          <span class="top-email">
+            General Enquiry : <a href="mailto:admin@kokanngo.org">admin@kokanngo.org</a>
+          </span>
+          <span class="top-sep">|</span>
+          <a href="great_place_to_work.html" class="top-link">
+            <i class="fa-solid fa-briefcase"></i> For Job
+          </a>
+          <span class="top-sep">|</span>
+          <a href="csrpartnership.html" class="top-link">CSR &amp; Partnership</a>
+        </div>
+
+        <div class="top-right">
+          <div class="translate-widget">
+            <select id="languageSelect" aria-label="Language Translate Widget">
+              <option value="">Select Language</option>
+              <option value="as">Assamese</option>
+              <option value="bn">Bengali</option>
+              <option value="gu">Gujarati</option>
+              <option value="hi">Hindi</option>
+              <option value="kn">Kannada</option>
+              <option value="ml">Malayalam</option>
+              <option value="mr">Marathi</option>
+              <option value="or">Odia (Oriya)</option>
+              <option value="pa">Punjabi (Gurmukhi)</option>
+              <option value="sa">Sanskrit</option>
+              <option value="ta">Tamil</option>
+              <option value="te">Telugu</option>
+              <option value="ur">Urdu</option>
+            </select>
+            <div class="translate-powered">
+              Powered by <span class="g-blue">G</span><span class="g-red">o</span><span class="g-yellow">o</span><span class="g-blue">g</span><span class="g-green">l</span><span class="g-red">e</span> <strong>Translate</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Navbar -->
+    <div class="navbar-wrap">
+      <div class="container navbar-inner">
+        <a href="index.html" class="logo-link">
+          <img class="logo-icon" src="assets/images/header/logo-he.webp" alt="Logo">
+        </a>
+
+        <div class="nav-backdrop" id="navBackdrop"></div>
+
+        <nav id="navMenu" class="nav-menu" aria-label="Main Navigation">
+          <div class="mobile-nav-header">
+            <img src="assets/images/header/logo-he.webp" alt="Kokan NGO Logo">
+            <button type="button" class="nav-close" id="navClose" aria-label="Close Menu">
+              <i class="fa-solid fa-xmark"></i>
+            </button>
+          </div>
+
+          <a href="index.html" class="nav-link">Home</a>
+
+          <!-- Who We Are -->
+          <div class="dropdown">
+            <a href="aboutus.html" class="nav-link dropdown-toggle-link">
+              <span>Who We Are</span>
+              <i class="fa-solid fa-chevron-down"></i>
+            </a>
+            <div class="dropdown-menu">
+              <div class="sub-dropdown">
+                <a href="aboutus.html" class="sub-toggle-link">
+                  <span>About Us</span>
+                  <i class="fa-solid fa-chevron-right"></i>
+                </a>
+                <div class="sub-dropdown-menu">
+                  <a href="aboutus.html">Reach &amp; Presence</a>
+                  <a href="journey.html">Journey</a>
+                  <a href="vision_mission.html">Vision / Mission</a>
+                  <a href="board_trustee.html">Board of Trustee</a>
+                </div>
+              </div>
+              <a href="certificates.html">Certificate</a>
+              <a href="recognition.html">Recognition</a>
+              <a href="accreditataion.html">Accreditation</a>
+              <a href="contactus.html">Contact us</a>
+              <a href="bank_details.html">Bank Details</a>
+            </div>
+          </div>
+
+          <!-- Programs -->
+          <div class="dropdown">
+            <a href="education.html" class="nav-link dropdown-toggle-link">
+              <span>Programs</span>
+              <i class="fa-solid fa-chevron-down"></i>
+            </a>
+            <div class="dropdown-menu">
+              <div class="sub-dropdown">
+                <a href="education.html" class="sub-toggle-link">
+                  <span>Education Support Program</span>
+                  <i class="fa-solid fa-chevron-right"></i>
+                </a>
+                <div class="sub-dropdown-menu">
+                  <a href="school_kit.html">School Kit</a>
+                  <a href="scholarship_program.html">Scholarship</a>
+                  <a href="recycle.html">Let's Recycle</a>
+                </div>
+              </div>
+
+              <div class="sub-dropdown">
+                <a href="orphanage.html" class="sub-toggle-link">
+                  <span>Orphanage Support Program</span>
+                  <i class="fa-solid fa-chevron-right"></i>
+                </a>
+                <div class="sub-dropdown-menu">
+                  <a href="premalaya_adoption_centre.html">Adoption Center</a>
+                  <a href="orphanage.html">Unicorn - CDC</a>
+                  <div class="sub-dropdown">
+                    <a href="saksham.html" class="sub-toggle-link">
+                      <span>Saksham</span>
+                      <i class="fa-solid fa-chevron-right"></i>
+                    </a>
+                    <div class="sub-dropdown-menu">
+                      <a href="sakshampartners.html">Saksham Partner</a>
+                      <a href="donate_in_kind.html">Donate In Kind</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <a href="village_development_program.html">Village Development Program</a>
+
+              <div class="sub-dropdown">
+                <a href="medical.html" class="sub-toggle-link">
+                  <span>Medical Support Program</span>
+                  <i class="fa-solid fa-chevron-right"></i>
+                </a>
+                <div class="sub-dropdown-menu">
+                  <a href="emergency-cases.html">Emergency Cases</a>
+                  <a href="successfull-cases.html">Successfull Cases</a>
+                  <a href="sulochana.html">Sulochana</a>
+                  <a href="#">HIV and Aids</a>
+                </div>
+              </div>
+
+              <a href="wash.html">WaSH Program</a>
+
+              <div class="sub-dropdown">
+                <a href="#" class="sub-toggle-link">
+                  <span>Humanitarian</span>
+                  <i class="fa-solid fa-chevron-right"></i>
+                </a>
+                <div class="sub-dropdown-menu">
+                  <a href="feed.html">Feed One Feed All</a>
+                  <div class="sub-dropdown">
+                    <a href="relief.html" class="sub-toggle-link">
+                      <span>Relief Program</span>
+                      <i class="fa-solid fa-chevron-right"></i>
+                    </a>
+                    <div class="sub-dropdown-menu">
+                      <a href="punjab_floods.html">Punjab Flood Relief</a>
+                      <a href="mandi_himachal_flood.html">Mandi Flood Relief</a>
+                      <a href="flood_relief.html">Wayanad Flood Relief</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <a href="access-to-justice.html">Access to Justice</a>
+            </div>
+          </div>
+
+          <!-- Get Involved -->
+          <div class="dropdown">
+            <a href="great_place_to_work.html" class="nav-link dropdown-toggle-link">
+              <span>Get Involved</span>
+              <i class="fa-solid fa-chevron-down"></i>
+            </a>
+            <div class="dropdown-menu">
+              <a href="great_place_to_work.html">Join Us</a>
+              <div class="sub-dropdown">
+                <a href="#" class="sub-toggle-link">
+                  <span>Partners</span>
+                  <i class="fa-solid fa-chevron-right"></i>
+                </a>
+                <div class="sub-dropdown-menu">
+                  <a href="implementing_partners.html">Implementing Partners</a>
+                  <a href="sakshampartners.html">NGO Partners</a>
+                  <a href="csrpartnership.html">CSR Partners</a>
+                  <a href="#">Public sector Partners</a>
+                </div>
+              </div>
+
+              <div class="sub-dropdown">
+                <a href="#" class="sub-toggle-link">
+                  <span>Campaigns</span>
+                  <i class="fa-solid fa-chevron-right"></i>
+                </a>
+                <div class="sub-dropdown-menu">
+                  <a href="school_kit.html">School Kit</a>
+                  <a href="padyatra.html">PADyatra</a>
+                  <a href="scholarship_program.html">Scholarship</a>
+                  <a href="feed.html">Feed One Feed All</a>
+                  <a href="blanket.html">Blanket</a>
+                  <a href="christmas.html">Christmas</a>
+                  <a href="best_bappa_of_the_year.html">Best Bappa of the Year</a>
+                </div>
+              </div>
+
+              <div class="sub-dropdown">
+                <a href="#" class="sub-toggle-link">
+                  <span>Ways to Give</span>
+                  <i class="fa-solid fa-chevron-right"></i>
+                </a>
+                <div class="sub-dropdown-menu">
+                  <a href="gift_in_kind.html">Gift In Kind</a>
+                  <a href="corporate_partnership.html">Corporate Partnership</a>
+                  <a href="foreign_contribution-fcra.html">Foreign Contribution</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <a href="https://forms.gle/HX1ErjrcfCEZZrsv5" target="_blank" rel="noopener" class="nav-link tax-pill">
+            For 10BD/80G
+          </a>
+
+          <a href="saksham.html" class="nav-badge-link">
+            <img src="assets/images/header/saksham-header.webp" alt="Saksham" class="saksham-badge-img">
+          </a>
+
+          <a href="csr.html" class="nav-badge-link">
+            <img src="assets/images/header/csr.webp" alt="CSR" class="csr-badge-img">
+          </a>
+        </nav>
+
+        <div class="nav-actions">
+          <a href="donation.html" class="donate-btn">
+            <span class="donate-heart"><i class="fa-solid fa-heart"></i></span>
+            <span>Donate Now</span>
+          </a>
+          <button type="button" class="menu-toggle" id="menuToggle" aria-label="Open Navigation Menu">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="subpage-content">
+
+  
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 0 0" width="0" height="0" focusable="false" role="none" style="visibility: hidden; position: absolute; left: -9999px; overflow: hidden;" ><defs><filter id="wp-duotone-dark-grayscale"><feColorMatrix color-interpolation-filters="sRGB" type="matrix" values=" .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 " /><feComponentTransfer color-interpolation-filters="sRGB" ><feFuncR type="table" tableValues="0 0.49803921568627" /><feFuncG type="table" tableValues="0 0.49803921568627" /><feFuncB type="table" tableValues="0 0.49803921568627" /><feFuncA type="table" tableValues="1 1" /></feComponentTransfer><feComposite in2="SourceGraphic" operator="in" /></filter></defs></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 0 0" width="0" height="0" focusable="false" role="none" style="visibility: hidden; position: absolute; left: -9999px; overflow: hidden;" ><defs><filter id="wp-duotone-grayscale"><feColorMatrix color-interpolation-filters="sRGB" type="matrix" values=" .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 " /><feComponentTransfer color-interpolation-filters="sRGB" ><feFuncR type="table" tableValues="0 1" /><feFuncG type="table" tableValues="0 1" /><feFuncB type="table" tableValues="0 1" /><feFuncA type="table" tableValues="1 1" /></feComponentTransfer><feComposite in2="SourceGraphic" operator="in" /></filter></defs></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 0 0" width="0" height="0" focusable="false" role="none" style="visibility: hidden; position: absolute; left: -9999px; overflow: hidden;" ><defs><filter id="wp-duotone-purple-yellow"><feColorMatrix color-interpolation-filters="sRGB" type="matrix" values=" .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 " /><feComponentTransfer color-interpolation-filters="sRGB" ><feFuncR type="table" tableValues="0.54901960784314 0.98823529411765" /><feFuncG type="table" tableValues="0 1" /><feFuncB type="table" tableValues="0.71764705882353 0.25490196078431" /><feFuncA type="table" tableValues="1 1" /></feComponentTransfer><feComposite in2="SourceGraphic" operator="in" /></filter></defs></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 0 0" width="0" height="0" focusable="false" role="none" style="visibility: hidden; position: absolute; left: -9999px; overflow: hidden;" ><defs><filter id="wp-duotone-blue-red"><feColorMatrix color-interpolation-filters="sRGB" type="matrix" values=" .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 " /><feComponentTransfer color-interpolation-filters="sRGB" ><feFuncR type="table" tableValues="0 1" /><feFuncG type="table" tableValues="0 0.27843137254902" /><feFuncB type="table" tableValues="0.5921568627451 0.27843137254902" /><feFuncA type="table" tableValues="1 1" /></feComponentTransfer><feComposite in2="SourceGraphic" operator="in" /></filter></defs></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 0 0" width="0" height="0" focusable="false" role="none" style="visibility: hidden; position: absolute; left: -9999px; overflow: hidden;" ><defs><filter id="wp-duotone-midnight"><feColorMatrix color-interpolation-filters="sRGB" type="matrix" values=" .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 " /><feComponentTransfer color-interpolation-filters="sRGB" ><feFuncR type="table" tableValues="0 0" /><feFuncG type="table" tableValues="0 0.64705882352941" /><feFuncB type="table" tableValues="0 1" /><feFuncA type="table" tableValues="1 1" /></feComponentTransfer><feComposite in2="SourceGraphic" operator="in" /></filter></defs></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 0 0" width="0" height="0" focusable="false" role="none" style="visibility: hidden; position: absolute; left: -9999px; overflow: hidden;" ><defs><filter id="wp-duotone-magenta-yellow"><feColorMatrix color-interpolation-filters="sRGB" type="matrix" values=" .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 " /><feComponentTransfer color-interpolation-filters="sRGB" ><feFuncR type="table" tableValues="0.78039215686275 1" /><feFuncG type="table" tableValues="0 0.94901960784314" /><feFuncB type="table" tableValues="0.35294117647059 0.47058823529412" /><feFuncA type="table" tableValues="1 1" /></feComponentTransfer><feComposite in2="SourceGraphic" operator="in" /></filter></defs></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 0 0" width="0" height="0" focusable="false" role="none" style="visibility: hidden; position: absolute; left: -9999px; overflow: hidden;" ><defs><filter id="wp-duotone-purple-green"><feColorMatrix color-interpolation-filters="sRGB" type="matrix" values=" .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 " /><feComponentTransfer color-interpolation-filters="sRGB" ><feFuncR type="table" tableValues="0.65098039215686 0.40392156862745" /><feFuncG type="table" tableValues="0 1" /><feFuncB type="table" tableValues="0.44705882352941 0.4" /><feFuncA type="table" tableValues="1 1" /></feComponentTransfer><feComposite in2="SourceGraphic" operator="in" /></filter></defs></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 0 0" width="0" height="0" focusable="false" role="none" style="visibility: hidden; position: absolute; left: -9999px; overflow: hidden;" ><defs><filter id="wp-duotone-blue-orange"><feColorMatrix color-interpolation-filters="sRGB" type="matrix" values=" .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 " /><feComponentTransfer color-interpolation-filters="sRGB" ><feFuncR type="table" tableValues="0.098039215686275 1" /><feFuncG type="table" tableValues="0 0.66274509803922" /><feFuncB type="table" tableValues="0.84705882352941 0.41960784313725" /><feFuncA type="table" tableValues="1 1" /></feComponentTransfer><feComposite in2="SourceGraphic" operator="in" /></filter></defs></svg>
+                <!-- Preloader -->
+     <!--    <div class="preloader">
+            <div class="preloader__image"></div>
+        </div> -->
+        <!-- /.preloader -->
+<!-- Google Tag Manager (noscript) -->
+
+<!-- End Google Tag Manager (noscript) -->
+    <div id="page" class="site page-wrapper">
+  
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+
+
+
+
+<!--  -->
+
+
+
+
+	       
+
+ 
+
+<!-- Font Awesome 6 (free) -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+
+<section id="team" class="team section-bg" style="background: var(--bg-light); padding: 30px 0 40px;">
+  <div class="container">
+
+    <div class="section-title">
+      <h2>Saksham Partners</h2>
+      <p>At Kokan NGO India, we believe that we are stronger together. We value the collaboration and cooperation of other NGOs who share our vision and mission of 
+      creating positive social change in India. We work with our Saksham Partners, to exchange knowledge, resources, 
+      and best practices, and to amplify our impact and reach.
+      </p>
+    </div>
+
+    <div class="row">
+
+      <!-- NEW CARD � Dharohar Vikas Sanstha (added at first position) -->
+      <div class="csr">
+        <div class="member">
+          <div class="pic"><img src="assets/images/subpages/15392f4a_dharohar.webp" class="img-fluid" alt="Dharohar Vikas Sanstha"></div>
+          <div class="member-info">
+            <h5><i class="fa fa-map-marker" aria-hidden="true"></i> Nainital, Uttarakhand</h5>
+            <div class="description-wrapper">
+              <div class="member-description" id="desc16">Dharohar Vikas Sanstha is committed to providing care, protection and holistic development to children from vulnerable and difficult backgrounds. The institution ensures that children�s basic needs, education, health, emotional well-being, and overall development are addressed in a safe, caring, and supportive environment. Dharohar Vikas Sanstha strives to create a home-like environment where children feel safe, valued, and supported. Through a nurturing and supportive environment children to become strong, independent and responsible individuals.</div>
+            </div>
+            <button class="read-more-btn" onclick="toggleReadMore('desc16', this)">Read More <i class="fas fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Shelter Trust -->
+      <div class="csr">
+        <div class="member">
+          <div class="pic"><img src="assets/images/subpages/9e4d5891_shelter.webp" class="img-fluid" alt="Shelter Trust"></div>
+          <div class="member-info">
+            <h5><i class="fa fa-map-marker" aria-hidden="true"></i> Tamil Nadu</h5>
+            <div class="description-wrapper">
+              <div class="member-description" id="desc0">Shelter Trust is a Child Care Institution (CCI) committed to providing care, protection and holistic development to children from vulnerable and difficult backgrounds. At present, the institution supports 45 children, ensuring that their basic needs, education, health, emotional well-being and overall development are taken care of in a safe and supportive environment. The institution focused on more than just providing shelter. The CCI is not just a shelter but the home for the children with all necessities nurtured and encouraged to become strong and independent individuals.</div>
+            </div>
+            <button class="read-more-btn" onclick="toggleReadMore('desc0', this)">Read More <i class="fas fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 1 (original) -->
+      <div class="csr">
+        <div class="member">
+          <div class="pic"><img src="assets/images/subpages/1c84b291_vidya-laxmi.webp" class="img-fluid" alt="Vidya Laxmi"></div>
+          <div class="member-info">
+            <h5><i class="fa fa-map-marker" aria-hidden="true"></i> Gujarat</h5>
+            <div class="description-wrapper">
+              <div class="member-description" id="desc1">Chhaydo charitable trust was started in 2018 with the intention of providing social services. Under this, vidya laxmi kanya chhatralay was started to provide education and shelter to poor and destitute girls. The shelter is providing to the poor girls of anatriyal taluka located in valsad. Our organization provides help to the girls for their living expenses, food, clothes, books and other educational expenses. We also provide good values to the girls and help to build their bright future for themselves.</div>
+            </div>
+            <button class="read-more-btn" onclick="toggleReadMore('desc1', this)">Read More <i class="fas fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 2 -->
+      <div class="csr">
+        <div class="member">
+          <div class="pic"><img src="assets/images/subpages/11ede966_sarvangi.webp" class="img-fluid" alt="Sarvangi Vikas Trust"></div>
+          <div class="member-info">
+            <h5><i class="fa fa-map-marker" aria-hidden="true"></i> Gujarat</h5>
+            <div class="description-wrapper">
+              <div class="member-description" id="desc2">Sarvangi Vikas Trust, established in the heart of Karutha, has been a glimmer of hope and transformation since its beginning. With a mission to uplift the underprivileged and marginalized, the trust has been tirelessly working towards the betterment of orphans, destitute children, and impoverished communities. Sarvangi Vikas Trust's unwavering commitment to social welfare has been a source of inspiration and change in the lives of 150 needy tribal Children.</div>
+            </div>
+            <button class="read-more-btn" onclick="toggleReadMore('desc2', this)">Read More <i class="fas fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 3 -->
+      <div class="csr">
+        <div class="member">
+          <div class="pic"><img src="assets/images/subpages/2b856374_ssvs.webp" class="img-fluid" alt="Sagar Samajik Vikas Sanstha"></div>
+          <div class="member-info">
+            <h5><i class="fa fa-map-marker" aria-hidden="true"></i> Madhya Pradesh</h5>
+            <div class="description-wrapper">
+              <div class="member-description" id="desc3">In 2018, recognizing the on-going need for child protection services, we transitioned from running the shelter home to managing a Children's Home (CCI), which continues to operate in Indore to this day. The CCI provides long-term care and protection for children who have been abandoned, orphaned, or otherwise left without a stable family environment. Through recreational activities, mentorship programs, and vocational training, we prepare children for successful futures. Our goal is to ensure that each child grows into a confident, independent individual, ready to take on the world. The CCI is more than just a shelter; currently 37 boys have it as a space where they are empowered to dream and achieve.</div>
+            </div>
+            <button class="read-more-btn" onclick="toggleReadMore('desc3', this)">Read More <i class="fas fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 4 -->
+      <div class="csr">
+        <div class="member">
+          <div class="pic"><img src="assets/images/subpages/5c94aebe_radhakrishan.webp" class="img-fluid" alt="Radha Krishna Bal Ashram"></div>
+          <div class="member-info">
+            <h5><i class="fa fa-map-marker" aria-hidden="true"></i> Haryana</h5>
+            <div class="description-wrapper">
+              <div class="member-description" id="desc4">Zila Yuva Shakti Sangathan is a social organization working for women and child development. In 2018, they started running a Child Care Institution namely Radha Krishna Bal Ashram dedicated to provide shelter, care, and support to children in need. Radha Krishna Bal Ashram offers not only a roof over their heads but also access to education, nutrition, healthcare and emotional support. The aim is to help these children build a better future, despite the challenges they face. The CCI is more than just a shelter; currently 21 boys are provided with all the necessities to grow, nurtured and encouraged to become strong and independent individuals.</div>
+            </div>
+            <button class="read-more-btn" onclick="toggleReadMore('desc4', this)">Read More <i class="fas fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 5 -->
+      <div class="csr">
+        <div class="member">
+          <div class="pic"><img src="assets/images/subpages/1502d134_sanskar.webp" class="img-fluid" alt="Sanskar Vastigruh"></div>
+          <div class="member-info">
+            <h5><i class="fa fa-map-marker" aria-hidden="true"></i> Maharashtra</h5>
+            <div class="description-wrapper">
+              <div class="member-description" id="desc5">Janajagruthi Samajik Yuva Pratisthan, a committed non-profit organization, operates Sanskar Vastigruh Shelter Home to support vulnerable children, including those who are differently abled and mentally challenged. Since many years, they have provided a safe and nurturing environment for 27 boys and girls, ensuring their holistic development.<br>This shelter home is not just a home for children but a place where they receive education, healthcare and specialized care, empowering them to lead fulfilling lives. Through inclusive learning, medical support and like skill training, the organization creates a lasting impact on their well-being and future opportunities.</div>
+            </div>
+            <button class="read-more-btn" onclick="toggleReadMore('desc5', this)">Read More <i class="fas fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 6 -->
+      <div class="csr">
+        <div class="member">
+          <div class="pic"><img src="assets/images/subpages/c7a6415a_ircds.webp" class="img-fluid" alt="IRCDS"></div>
+          <div class="member-info">
+            <h5><i class="fa fa-map-marker" aria-hidden="true"></i> Tamil Nadu</h5>
+            <div class="description-wrapper">
+              <div class="member-description" id="desc6">IRCDS was started in 1977 under societies Act. IRCDS has implemented various development and emergency projects as per the essential needs of the people, when necessary, period. Now it is working for Destitute Children, Anti Child Labour, Bonded Labour Abolishment, Destitute women, farmers development, Environment, youth development, TB patients, Destitute Elders, women Self Help Group, etc in Sivaganga district.</div>
+            </div>
+            <button class="read-more-btn" onclick="toggleReadMore('desc6', this)">Read More <i class="fas fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 7 -->
+      <div class="csr">
+        <div class="member">
+          <div class="pic"><img src="assets/images/subpages/0daae59a_faithben.webp" class="img-fluid" alt="The Home Of Faith"></div>
+          <div class="member-info">
+            <h5><i class="fa fa-map-marker" aria-hidden="true"></i> Karnataka</h5>
+            <div class="description-wrapper">
+              <div class="member-description" id="desc7">The Home Of Faith was established as a dedicated Children's Home for the ongoing need for safe and supportive environment for vulnerable children. Located in Bengaluru, it currently cares for 45 children, offering them more than just a roof over their heads. The home ensures access to education, nutrition and loving environment where each child can thrive. Our aim is to create a space where children are not only protected but also empowered to build meaningful and independent futures.</div>
+            </div>
+            <button class="read-more-btn" onclick="toggleReadMore('desc7', this)">Read More <i class="fas fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 8 -->
+      <div class="csr">
+        <div class="member">
+          <div class="pic"><img src="assets/images/subpages/e082d8c5_sanjeevini-foundation.webp" class="img-fluid" alt="Sanjeevini Foundation"></div>
+          <div class="member-info">
+            <h5><i class="fa fa-map-marker" aria-hidden="true"></i> Karnataka</h5>
+            <div class="description-wrapper">
+              <div class="member-description" id="desc8">Sanjeevini Foundation is a social organization dedicated to the development and empowerment of women and children. In 2024, the foundation established Sanjeevini Bal Ashram, a shelter home committed to providing care, protection, and long-term support to children in need. The ashram offers a safe and nurturing environment for children who have been abandoned or orphaned. Beyond shelter, it ensures access to quality education, healthcare, and specialized care, helping each child grow with dignity and confidence. Sanjeevini Bal Ashram not only keeps children safe but also helps them grow and reach their full potential, guiding them toward a better and brighter future.</div>
+            </div>
+            <button class="read-more-btn" onclick="toggleReadMore('desc8', this)">Read More <i class="fas fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 9 -->
+      <div class="csr">
+        <div class="member">
+          <div class="pic"><img src="assets/images/subpages/f44ff9d3_sivasram.webp" class="img-fluid" alt="Sivasram"></div>
+          <div class="member-info">
+            <h5><i class="fa fa-map-marker" aria-hidden="true"></i> West Bengal</h5>
+            <div class="description-wrapper">
+              <div class="member-description" id="desc9">Sivasram is more than just a shelter it's a home filled with care, warmth, and hope. We provide a safe and nurturing environment for children who have been abandoned, orphaned, or are in vulnerable circumstances. Here, every child receives not only shelter but also access to quality education, nutritious meals, healthcare, and emotional support. Sivasram is a loving home to 25 bright and resilient children, each of whom is encouraged to dream, grow, and thrive. We believe that every child deserves not only the basic necessities of life but also the love, dignity, and opportunities that empower them to build a brighter future.</div>
+            </div>
+            <button class="read-more-btn" onclick="toggleReadMore('desc9', this)">Read More <i class="fas fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 10 -->
+      <div class="csr">
+        <div class="member">
+          <div class="pic"><img src="assets/images/subpages/1d51007a_balgruha.webp" class="img-fluid" alt="Shrichaya Balgruha"></div>
+          <div class="member-info">
+            <h5><i class="fa fa-map-marker" aria-hidden="true"></i> Maharashtra</h5>
+            <div class="description-wrapper">
+              <div class="member-description" id="desc10">Shrichaya Balgruha is a nurturing home dedicated to providing love, care and protection to children in need. The home supports the children who have been orphaned, abandoned or come from challenging circumstances. At present, Shrichaya Balgruha is a family of 130 children, from whom not a single rupee is taken including those with disabilities such as vision impairment, and other special needs. They strive to ensure that every child regardless of their background or abilities receives equal opportunities to grow, learn, and thrive. Shrichaya Balgruha, believes in empowering children to dream confidently and build a future filled with dignity, independence, and hope.</div>
+            </div>
+            <button class="read-more-btn" onclick="toggleReadMore('desc10', this)">Read More <i class="fas fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 11 -->
+      <div class="csr">
+        <div class="member">
+          <div class="pic"><img src="assets/images/subpages/9d602652_adarana-trust.webp" class="img-fluid" alt="Aadarana Trust"></div>
+          <div class="member-info">
+            <h5><i class="fa fa-map-marker" aria-hidden="true"></i> Telangana</h5>
+            <div class="description-wrapper">
+              <div class="member-description" id="desc11">Aadarana Trust under Smile Always Foundation runs a shelter home in Telangana and works to support children who are in need. The trust takes cares of orphans, abandoned children and children from very poor backgrounds. At the shelter home, children are given a safe place to live, regular food, education and care. The aim of the Aadarana Trust is not only to protect children but also to empower them to become independent, responsible individuals in the future.</div>
+            </div>
+            <button class="read-more-btn" onclick="toggleReadMore('desc11', this)">Read More <i class="fas fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 12 -->
+      <div class="csr">
+        <div class="member">
+          <div class="pic"><img src="assets/images/subpages/d9e6812d_malik.webp" class="img-fluid" alt="Sabka Malik Ek Pratishthan"></div>
+          <div class="member-info">
+            <h5><i class="fa fa-map-marker" aria-hidden="true"></i> Maharashtra</h5>
+            <div class="description-wrapper">
+              <div class="member-description" id="desc12">Sabka Malik Ek Pratishthan is a charitable organization committed to supporting orphans, abandoned children, and children from vulnerable backgrounds. The Pratishthan provides a safe and nurturing environment while focusing on basic needs, value-based learning, and overall development. Its mission is to support children in building a safe and independent future and also guide children toward a better and responsible future.</div>
+            </div>
+            <button class="read-more-btn" onclick="toggleReadMore('desc12', this)">Read More <i class="fas fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 13 -->
+      <div class="csr">
+        <div class="member">
+          <div class="pic"><img src="assets/images/subpages/7cd44671_pragathi.webp" class="img-fluid" alt="Pragathi Balabhavan"></div>
+          <div class="member-info">
+            <h5><i class="fa fa-map-marker" aria-hidden="true"></i> Kerala</h5>
+            <div class="description-wrapper">
+              <div class="member-description" id="desc13">Pragathi Balabhavan is a Child Care Institution committed to the holistic development and protection of children who come from vulnerable and difficult backgrounds. The institution focuses on more than just providing shelter. Children at Pragathi Balabhavan are supported with formal education, balanced nutrition, regular healthcare and enabling them to heal, learn and grow. The CCI is not just a shelter but the home for the children with all necessities nurtured and encouraged to become strong and independent individuals.</div>
+            </div>
+            <button class="read-more-btn" onclick="toggleReadMore('desc13', this)">Read More <i class="fas fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 14 -->
+      <div class="csr">
+        <div class="member">
+          <div class="pic"><img src="assets/images/subpages/ae434900_Jaikishan.webp" class="img-fluid" alt="Jai Kishan Shikshan Sanstha"></div>
+          <div class="member-info">
+            <h5><i class="fa fa-map-marker" aria-hidden="true"></i> Maharashtra</h5>
+            <div class="description-wrapper">
+              <div class="member-description" id="desc14">Jai Kishan Shikshan Sanstha runs a Child Care Institution in the name of Bhagwan Baba Balika Ashram dedicated to the holistic development, care and protection of children. The Ashram works with the firm belief that every child deserves a safe, nurturing environment for the children. The Child Care Institution is not merely a place of residence but a true home where every necessity is thoughtfully provided. Through guidance, mentoring, and continuous support, the Ashram nurtures the children to become strong, self-reliant, and independent individuals, capable of building a positive future for themselves and contributing meaningfully to society.</div>
+            </div>
+            <button class="read-more-btn" onclick="toggleReadMore('desc14', this)">Read More <i class="fas fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 15 -->
+      <div class="csr">
+        <div class="member">
+          <div class="pic"><img src="assets/images/subpages/210209a9_sevashram.webp" class="img-fluid" alt="Nirmitee Pratisthan Sevashram"></div>
+          <div class="member-info">
+            <h5><i class="fa fa-map-marker" aria-hidden="true"></i> Maharashtra</h5>
+            <div class="description-wrapper">
+              <div class="member-description" id="desc15">Nirmitee Pratisthan Sevashram is a dedicated shelter home committed to supporting children from underprivileged backgrounds, including orphans, children of single parents and economically weaker backgrounds. The organization ensures that no financial burden is placed on the children or their families, not a single rupee is charged for any service provided. Every essential need, including food, clothing, shelter, education, and healthcare, is fulfilled through organization. The focus is not only on meeting basic needs but also on empowering children with opportunities for education, personal development, and a brighter future.</div>
+            </div>
+            <button class="read-more-btn" onclick="toggleReadMore('desc15', this)">Read More <i class="fas fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- row -->
+  </div><!-- container -->
+</section>
+
+
+
+
+
+
+
+
+
+
+
+  </div>
+      <!-- #page -->
+
+
+
+
+
+
+
+
+
+
+
+
+<!--   Unlimited Elements Scripts  --> 
+
+
+          
+
+
+
+
+
+
+   
+
+  </main>
+
+<!-- Footer -->
+  <footer class="footer-section">
+    <div class="section-container">
+      <div class="footer-grid">
+        <div class="footer-logo-box">
+          <img src="assets/images/header/footer-logo.png" alt="Kokan NGO Logo">
+          <a href="donation.html" class="footer-donate">
+            <span>Donate Now</span>
+            <i class="fa-solid fa-heart"></i>
+          </a>
+        </div>
+
+        <div class="footer-col">
+          <h3>Our Policies</h3>
+          <ul>
+            <li><a href="privacy_policy.html">Privacy Policy</a></li>
+            <li><a href="terms_condition.html">Terms &amp; Condition</a></li>
+            <li><a href="refund_cancellation.html">Refund &amp; Cancellation</a></li>
+            <li><a href="disclaimer.html">Disclaimer</a></li>
+            <li><a href="donor_privacy_policy.html">Donor Privacy Policy</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="blogs.html">Blogs</a></li>
+            <li><a href="compliance.html">Compliance</a></li>
+            <li><a href="annual-report.html">Annual Report</a></li>
+            <li><a href="kokan_kala_mahostav.html">14 Year Of Social Impact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Our Campaigns</h3>
+          <ul>
+            <li><a href="padyatra.html">PADyatra</a></li>
+            <li><a href="feed.html">Feed One Feed All</a></li>
+            <li><a href="access-to-justice.html">Access To Justice</a></li>
+            <li><a href="school_kit.html">School Kit</a></li>
+            <li><a href="blanket.html">Blanket</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <hr class="footer-divider">
+
+      <p class="notice">
+        <strong>Caution Notice:</strong> It has come to our attention that certain unauthorized individuals and entities are falsely claiming affiliation with Kokan NGO India. Please be advised that Kokan NGO India does not operate any investment or trading platforms, does not solicit funds for such purposes, and never requests confidential information through unofficial channels. We disclaim responsibility for losses resulting from such fraudulent misrepresentation.
+      </p>
+
+      <hr class="footer-divider">
+
+      <div class="footer-bottom">
+        <p class="copyright">© Copyright 2026 Kokan NGO India. All Rights Reserved.</p>
+
+        <div class="social-icons">
+          <a href="https://www.linkedin.com/sharing/share-offsite/?url=https://www.kokanngo.org/" target="_blank" rel="noopener" class="icon-svg" aria-label="LinkedIn">
+            <i class="fa-brands fa-linkedin-in"></i>
+          </a>
+          <a href="https://www.instagram.com/kokanngo_india/" target="_blank" rel="noopener" class="icon-svg" aria-label="Instagram">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+          <a href="https://www.whatsapp.com/channel/0029VaBvSvYAO7RR2uVrHL2k" target="_blank" rel="noopener" class="icon-svg" aria-label="WhatsApp">
+            <i class="fa-brands fa-whatsapp"></i>
+          </a>
+          <a href="https://www.youtube.com/@kokanngoindia?sub_confirmation=1" target="_blank" rel="noopener" class="icon-svg" aria-label="YouTube">
+            <i class="fa-brands fa-youtube"></i>
+          </a>
+          <a href="https://www.facebook.com/Kokanngo.org" target="_blank" rel="noopener" class="icon-svg" aria-label="Facebook">
+            <i class="fa-brands fa-facebook-f"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Widgets -->
+  <a href="https://wa.me/7709585110" target="_blank" rel="noopener" class="whatsapp-float" aria-label="Chat on WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <a href="#" class="back-top" id="backTop" aria-label="Back to top">
+    <i class="fa-solid fa-chevron-up"></i>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>

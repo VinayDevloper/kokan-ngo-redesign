@@ -1,0 +1,840 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kokan NGO India -</title>
+  <link rel="icon" type="image/png" href="assets/images/header/cropped-Logo-1.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/blogs.css">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    /* Ensure shared header & footer stay consistent over page-specific CSS */
+    .subpage-content { min-height: 55vh; }
+    .subpage-content img { max-width: 100%; height: auto; }
+  </style>
+</head>
+<body>
+<!-- Header -->
+  <header class="site-header">
+    <!-- Top Utility Bar -->
+    <div class="top-bar">
+      <div class="container top-bar-inner">
+        <div class="top-left">
+          <span class="top-phone">
+            <i class="fa-solid fa-phone"></i>
+            <a href="tel:+9102249737396">+91-022 4973 7396</a>
+          </span>
+          <span class="top-sep">|</span>
+          <span class="top-email">
+            General Enquiry : <a href="mailto:admin@kokanngo.org">admin@kokanngo.org</a>
+          </span>
+          <span class="top-sep">|</span>
+          <a href="great_place_to_work.html" class="top-link">
+            <i class="fa-solid fa-briefcase"></i> For Job
+          </a>
+          <span class="top-sep">|</span>
+          <a href="csrpartnership.html" class="top-link">CSR &amp; Partnership</a>
+        </div>
+
+        <div class="top-right">
+          <div class="translate-widget">
+            <select id="languageSelect" aria-label="Language Translate Widget">
+              <option value="">Select Language</option>
+              <option value="as">Assamese</option>
+              <option value="bn">Bengali</option>
+              <option value="gu">Gujarati</option>
+              <option value="hi">Hindi</option>
+              <option value="kn">Kannada</option>
+              <option value="ml">Malayalam</option>
+              <option value="mr">Marathi</option>
+              <option value="or">Odia (Oriya)</option>
+              <option value="pa">Punjabi (Gurmukhi)</option>
+              <option value="sa">Sanskrit</option>
+              <option value="ta">Tamil</option>
+              <option value="te">Telugu</option>
+              <option value="ur">Urdu</option>
+            </select>
+            <div class="translate-powered">
+              Powered by <span class="g-blue">G</span><span class="g-red">o</span><span class="g-yellow">o</span><span class="g-blue">g</span><span class="g-green">l</span><span class="g-red">e</span> <strong>Translate</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Navbar -->
+    <div class="navbar-wrap">
+      <div class="container navbar-inner">
+        <a href="index.html" class="logo-link">
+          <img class="logo-icon" src="assets/images/header/logo-he.webp" alt="Logo">
+        </a>
+
+        <div class="nav-backdrop" id="navBackdrop"></div>
+
+        <nav id="navMenu" class="nav-menu" aria-label="Main Navigation">
+          <div class="mobile-nav-header">
+            <img src="assets/images/header/logo-he.webp" alt="Kokan NGO Logo">
+            <button type="button" class="nav-close" id="navClose" aria-label="Close Menu">
+              <i class="fa-solid fa-xmark"></i>
+            </button>
+          </div>
+
+          <a href="index.html" class="nav-link">Home</a>
+
+          <!-- Who We Are -->
+          <div class="dropdown">
+            <a href="aboutus.html" class="nav-link dropdown-toggle-link">
+              <span>Who We Are</span>
+              <i class="fa-solid fa-chevron-down"></i>
+            </a>
+            <div class="dropdown-menu">
+              <div class="sub-dropdown">
+                <a href="aboutus.html" class="sub-toggle-link">
+                  <span>About Us</span>
+                  <i class="fa-solid fa-chevron-right"></i>
+                </a>
+                <div class="sub-dropdown-menu">
+                  <a href="aboutus.html">Reach &amp; Presence</a>
+                  <a href="journey.html">Journey</a>
+                  <a href="vision_mission.html">Vision / Mission</a>
+                  <a href="board_trustee.html">Board of Trustee</a>
+                </div>
+              </div>
+              <a href="certificates.html">Certificate</a>
+              <a href="recognition.html">Recognition</a>
+              <a href="accreditataion.html">Accreditation</a>
+              <a href="contactus.html">Contact us</a>
+              <a href="bank_details.html">Bank Details</a>
+            </div>
+          </div>
+
+          <!-- Programs -->
+          <div class="dropdown">
+            <a href="education.html" class="nav-link dropdown-toggle-link">
+              <span>Programs</span>
+              <i class="fa-solid fa-chevron-down"></i>
+            </a>
+            <div class="dropdown-menu">
+              <div class="sub-dropdown">
+                <a href="education.html" class="sub-toggle-link">
+                  <span>Education Support Program</span>
+                  <i class="fa-solid fa-chevron-right"></i>
+                </a>
+                <div class="sub-dropdown-menu">
+                  <a href="school_kit.html">School Kit</a>
+                  <a href="scholarship_program.html">Scholarship</a>
+                  <a href="recycle.html">Let's Recycle</a>
+                </div>
+              </div>
+
+              <div class="sub-dropdown">
+                <a href="orphanage.html" class="sub-toggle-link">
+                  <span>Orphanage Support Program</span>
+                  <i class="fa-solid fa-chevron-right"></i>
+                </a>
+                <div class="sub-dropdown-menu">
+                  <a href="premalaya_adoption_centre.html">Adoption Center</a>
+                  <a href="orphanage.html">Unicorn - CDC</a>
+                  <div class="sub-dropdown">
+                    <a href="saksham.html" class="sub-toggle-link">
+                      <span>Saksham</span>
+                      <i class="fa-solid fa-chevron-right"></i>
+                    </a>
+                    <div class="sub-dropdown-menu">
+                      <a href="sakshampartners.html">Saksham Partner</a>
+                      <a href="donate_in_kind.html">Donate In Kind</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <a href="village_development_program.html">Village Development Program</a>
+
+              <div class="sub-dropdown">
+                <a href="medical.html" class="sub-toggle-link">
+                  <span>Medical Support Program</span>
+                  <i class="fa-solid fa-chevron-right"></i>
+                </a>
+                <div class="sub-dropdown-menu">
+                  <a href="emergency-cases.html">Emergency Cases</a>
+                  <a href="successfull-cases.html">Successfull Cases</a>
+                  <a href="sulochana.html">Sulochana</a>
+                  <a href="#">HIV and Aids</a>
+                </div>
+              </div>
+
+              <a href="wash.html">WaSH Program</a>
+
+              <div class="sub-dropdown">
+                <a href="#" class="sub-toggle-link">
+                  <span>Humanitarian</span>
+                  <i class="fa-solid fa-chevron-right"></i>
+                </a>
+                <div class="sub-dropdown-menu">
+                  <a href="feed.html">Feed One Feed All</a>
+                  <div class="sub-dropdown">
+                    <a href="relief.html" class="sub-toggle-link">
+                      <span>Relief Program</span>
+                      <i class="fa-solid fa-chevron-right"></i>
+                    </a>
+                    <div class="sub-dropdown-menu">
+                      <a href="punjab_floods.html">Punjab Flood Relief</a>
+                      <a href="mandi_himachal_flood.html">Mandi Flood Relief</a>
+                      <a href="flood_relief.html">Wayanad Flood Relief</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <a href="access-to-justice.html">Access to Justice</a>
+            </div>
+          </div>
+
+          <!-- Get Involved -->
+          <div class="dropdown">
+            <a href="great_place_to_work.html" class="nav-link dropdown-toggle-link">
+              <span>Get Involved</span>
+              <i class="fa-solid fa-chevron-down"></i>
+            </a>
+            <div class="dropdown-menu">
+              <a href="great_place_to_work.html">Join Us</a>
+              <div class="sub-dropdown">
+                <a href="#" class="sub-toggle-link">
+                  <span>Partners</span>
+                  <i class="fa-solid fa-chevron-right"></i>
+                </a>
+                <div class="sub-dropdown-menu">
+                  <a href="implementing_partners.html">Implementing Partners</a>
+                  <a href="sakshampartners.html">NGO Partners</a>
+                  <a href="csrpartnership.html">CSR Partners</a>
+                  <a href="#">Public sector Partners</a>
+                </div>
+              </div>
+
+              <div class="sub-dropdown">
+                <a href="#" class="sub-toggle-link">
+                  <span>Campaigns</span>
+                  <i class="fa-solid fa-chevron-right"></i>
+                </a>
+                <div class="sub-dropdown-menu">
+                  <a href="school_kit.html">School Kit</a>
+                  <a href="padyatra.html">PADyatra</a>
+                  <a href="scholarship_program.html">Scholarship</a>
+                  <a href="feed.html">Feed One Feed All</a>
+                  <a href="blanket.html">Blanket</a>
+                  <a href="christmas.html">Christmas</a>
+                  <a href="best_bappa_of_the_year.html">Best Bappa of the Year</a>
+                </div>
+              </div>
+
+              <div class="sub-dropdown">
+                <a href="#" class="sub-toggle-link">
+                  <span>Ways to Give</span>
+                  <i class="fa-solid fa-chevron-right"></i>
+                </a>
+                <div class="sub-dropdown-menu">
+                  <a href="gift_in_kind.html">Gift In Kind</a>
+                  <a href="corporate_partnership.html">Corporate Partnership</a>
+                  <a href="foreign_contribution-fcra.html">Foreign Contribution</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <a href="https://forms.gle/HX1ErjrcfCEZZrsv5" target="_blank" rel="noopener" class="nav-link tax-pill">
+            For 10BD/80G
+          </a>
+
+          <a href="saksham.html" class="nav-badge-link">
+            <img src="assets/images/header/saksham-header.webp" alt="Saksham" class="saksham-badge-img">
+          </a>
+
+          <a href="csr.html" class="nav-badge-link">
+            <img src="assets/images/header/csr.webp" alt="CSR" class="csr-badge-img">
+          </a>
+        </nav>
+
+        <div class="nav-actions">
+          <a href="donation.html" class="donate-btn">
+            <span class="donate-heart"><i class="fa-solid fa-heart"></i></span>
+            <span>Donate Now</span>
+          </a>
+          <button type="button" class="menu-toggle" id="menuToggle" aria-label="Open Navigation Menu">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="subpage-content">
+
+
+
+
+
+
+<!-- ===== SUB-HEADER ===== -->
+
+<div class="sub-header" id="subHeader">
+
+    <div class="sub-header-inner">
+
+        <!-- Left: Contact Info -->
+
+        <div class="sub-header-left">
+
+            <span class="sub-header-item">
+
+                <i class="fas fa-phone-alt"></i> 
+
+                <a href="tel:+9102249737396">+91-022 4973 7396</a>
+
+            </span>
+
+            
+
+            <span class="sub-header-separator">|</span>
+
+            
+
+            <span class="sub-header-item">
+
+                <i class="fas fa-envelope"></i> 
+
+                <a href="mailto:admin@kokanngo.org">General Enquiry : admin@kokanngo.org</a>
+
+            </span>
+
+            
+
+            <span class="sub-header-separator">|</span>
+
+            
+
+            <span class="sub-header-item">
+
+                <i class="fas fa-briefcase"></i> 
+
+                <a href="#">For Job</a>
+
+            </span>
+
+            
+
+            <span class="sub-header-separator">|</span>
+
+            
+
+            <span class="sub-header-item">
+
+                <i class="fas fa-handshake"></i> 
+
+                <a href="#">CSR &amp; Partnership</a>
+
+            </span>
+
+        </div>
+
+        
+
+        <!-- Right: Social Icons + Donate -->
+
+        
+
+    </div>
+
+</div>
+
+
+
+<!-- ===== MAIN HEADER ===== -->
+
+
+
+
+
+<!-- ===== MOBILE OVERLAY ===== -->
+
+<div class="mobile-overlay" id="mobileOverlay"></div>
+
+<!-- Hero Section -->
+
+<!-- <section class="hero-section">
+
+    <div class="hero-inner">
+
+        <div class="hero-content">
+
+            <div class="hero-label">
+
+                <span class="label-our">Our</span>
+
+                <span class="label-blog">Blog</span>
+
+            </div>
+
+            <p class="hero-description">
+
+                Stories, insights and updates from our journey towards education, empowerment and brighter tomorrow.            </p>
+
+        </div>
+
+        <div class="hero-image-wrapper">
+
+                            <img src="https://blog.kokanngo.org/wp-content/themes/kokan-ngo-blogs/assets/images/hero-blog.jpg" alt="Kokan NGO children" loading="lazy">
+
+                        <div class="overlay"></div>
+
+        </div>
+
+    </div>
+
+
+
+    <div class="hero-wave">
+
+        <svg viewBox="0 0 1200 80" preserveAspectRatio="none">
+
+            <path d="M0,40 C300,80 600,0 900,40 C1050,60 1150,70 1200,60 L1200,80 L0,80 Z" fill="#F8FAFC"/>
+
+            <path d="M0,50 C300,70 600,20 900,50 C1050,65 1150,75 1200,65 L1200,80 L0,80 Z" fill="url(#waveGrad)" opacity="0.15"/>
+
+            <defs>
+
+                <linearGradient id="waveGrad" x1="0" y1="0" x2="1" y2="0">
+
+                    <stop offset="0%" stop-color="#31259E"/>
+
+                    <stop offset="50%" stop-color="#EDE8FF"/>
+
+                    <stop offset="100%" stop-color="#FF6600"/>
+
+                </linearGradient>
+
+            </defs>
+
+        </svg>
+
+    </div>
+
+</section> -->
+
+
+
+<!-- Section Heading -->
+
+<div class="section-heading">
+
+    <h2>All Articles</h2>
+
+</div>
+
+
+
+<!-- Blog Grid -->
+
+<section class="blog-grid-section">
+
+    <div class="blog-grid">
+
+        
+
+<article class="blog-card">
+
+    <div class="card-image">
+
+                    <img src="assets/images/subpages/71b6defb_Human-Rights-Day-600x400.png" alt="Guardians of Innocence: Why Every Child Deserves Protection on Human Rights Day" loading="lazy">
+
+                
+
+                    <span class="category-badge">Uncategorized</span>
+
+            </div>
+
+
+
+    <div class="card-body">
+
+        <div class="card-date">
+
+            <i class="fas fa-calendar-alt"></i> Dec 10, 2026        </div>
+
+
+
+        <h3 class="card-title">
+
+            <a href="https://blog.kokanngo.org/human-rights-day-2026/">Guardians of Innocence: Why Every Child Deserves Protection on Human Rights Day</a>
+
+        </h3>
+
+
+
+        <p class="card-excerpt">
+
+            Every child enters this world with a pure heart, boundless curiosity, and a fundamental birthright to grow up in peace,...        </p>
+
+
+
+        <a href="https://blog.kokanngo.org/human-rights-day-2026/" class="read-more">
+
+            Read More <i class="fas fa-arrow-right"></i>
+
+        </a>
+
+    </div>
+
+</article>
+
+<article class="blog-card">
+
+    <div class="card-image">
+
+                    <img src="assets/images/subpages/402fd21a_International-Civil-Aviation-Day-600x400.png" alt="Fueling Every Young Dreamer’s Flight: Supporting Education, Ambition, and Hope" loading="lazy">
+
+                
+
+                    <span class="category-badge">Uncategorized</span>
+
+            </div>
+
+
+
+    <div class="card-body">
+
+        <div class="card-date">
+
+            <i class="fas fa-calendar-alt"></i> Dec 7, 2026        </div>
+
+
+
+        <h3 class="card-title">
+
+            <a href="https://blog.kokanngo.org/international-civil-aviation-day-2026/">Fueling Every Young Dreamer’s Flight: Supporting Education, Ambition, and Hope</a>
+
+        </h3>
+
+
+
+        <p class="card-excerpt">
+
+            Every time a silver aircraft glides effortlessly across the open sky, it reminds us that human determination can overcome gravity...        </p>
+
+
+
+        <a href="https://blog.kokanngo.org/international-civil-aviation-day-2026/" class="read-more">
+
+            Read More <i class="fas fa-arrow-right"></i>
+
+        </a>
+
+    </div>
+
+</article>
+
+<article class="blog-card">
+
+    <div class="card-image">
+
+                    <img src="assets/images/subpages/6369d562_World-Soil-Day-600x400.png" alt="Small Seeds, Living Soil: How Kokan NGO India’s Seed Ball Drives Nurture Sustainable Villages" loading="lazy">
+
+                
+
+                    <span class="category-badge">Uncategorized</span>
+
+            </div>
+
+
+
+    <div class="card-body">
+
+        <div class="card-date">
+
+            <i class="fas fa-calendar-alt"></i> Dec 5, 2026        </div>
+
+
+
+        <h3 class="card-title">
+
+            <a href="https://blog.kokanngo.org/world-soil-day-2026/">Small Seeds, Living Soil: How Kokan NGO India’s Seed Ball Drives Nurture Sustainable Villages</a>
+
+        </h3>
+
+
+
+        <p class="card-excerpt">
+
+            Beneath our footsteps lies a quiet, miraculous universe that sustains every harvest, forest, and rural livelihood as communities across India...        </p>
+
+
+
+        <a href="https://blog.kokanngo.org/world-soil-day-2026/" class="read-more">
+
+            Read More <i class="fas fa-arrow-right"></i>
+
+        </a>
+
+    </div>
+
+</article>
+
+<article class="blog-card">
+
+    <div class="card-image">
+
+                    <img src="assets/images/subpages/74de027a_International-Day-of-Persons-with-Disabilities-600x400.png" alt="Every Step with Dignity: Advancing Equal Opportunities on the International Day of Persons with Disabilities" loading="lazy">
+
+                
+
+                    <span class="category-badge">Uncategorized</span>
+
+            </div>
+
+
+
+    <div class="card-body">
+
+        <div class="card-date">
+
+            <i class="fas fa-calendar-alt"></i> Dec 3, 2026        </div>
+
+
+
+        <h3 class="card-title">
+
+            <a href="https://blog.kokanngo.org/international-day-of-persons-with-disabilities/">Every Step with Dignity: Advancing Equal Opportunities on the International Day of Persons with Disabilities</a>
+
+        </h3>
+
+
+
+        <p class="card-excerpt">
+
+            True societal strength shines brightest when every citizen moves forward with confidence, independence, and heartfelt respect as communities unite to...        </p>
+
+
+
+        <a href="https://blog.kokanngo.org/international-day-of-persons-with-disabilities/" class="read-more">
+
+            Read More <i class="fas fa-arrow-right"></i>
+
+        </a>
+
+    </div>
+
+</article>
+
+<article class="blog-card">
+
+    <div class="card-image">
+
+                    <img src="assets/images/subpages/187b4885_Thumbnail-6-600x400.png" alt="Knowledge Over Stigma: Advancing Health Awareness on World AIDS Day with Kokan NGO India" loading="lazy">
+
+                
+
+                    <span class="category-badge">Uncategorized</span>
+
+            </div>
+
+
+
+    <div class="card-body">
+
+        <div class="card-date">
+
+            <i class="fas fa-calendar-alt"></i> Dec 1, 2026        </div>
+
+
+
+        <h3 class="card-title">
+
+            <a href="https://blog.kokanngo.org/world-aids-day/">Knowledge Over Stigma: Advancing Health Awareness on World AIDS Day with Kokan NGO India</a>
+
+        </h3>
+
+
+
+        <p class="card-excerpt">
+
+            Compassionate understanding and accurate scientific knowledge can heal deep societal fears as communities across our nation unite to observe World...        </p>
+
+
+
+        <a href="https://blog.kokanngo.org/world-aids-day/" class="read-more">
+
+            Read More <i class="fas fa-arrow-right"></i>
+
+        </a>
+
+    </div>
+
+</article>
+
+<article class="blog-card">
+
+    <div class="card-image">
+
+                    <img src="assets/images/subpages/42b80ab7_27-Nov-REX-Karmaveer-Chakra-ON-600x400.png" alt="A Proud Milestone: Dayanand Kubal Honored with REX Karmaveer Chakra and UN Fellowship" loading="lazy">
+
+                
+
+                    <span class="category-badge">Uncategorized</span>
+
+            </div>
+
+
+
+    <div class="card-body">
+
+        <div class="card-date">
+
+            <i class="fas fa-calendar-alt"></i> Nov 27, 2026        </div>
+
+
+
+        <h3 class="card-title">
+
+            <a href="https://blog.kokanngo.org/rex-karmaveer-chakra-award-2026/">A Proud Milestone: Dayanand Kubal Honored with REX Karmaveer Chakra and UN Fellowship</a>
+
+        </h3>
+
+
+
+        <p class="card-excerpt">
+
+            Every great humanitarian journey begins with a single compassionate heart determined to turn silent rural struggles into lasting hope, and...        </p>
+
+
+
+        <a href="https://blog.kokanngo.org/rex-karmaveer-chakra-award-2026/" class="read-more">
+
+            Read More <i class="fas fa-arrow-right"></i>
+
+        </a>
+
+    </div>
+
+</article>    </div>
+
+
+
+    <!-- Pagination -->
+
+    <div class="pagination"><span class="active">1</span><a href="https://blog.kokanngo.org/page/2/">2</a><a href="https://blog.kokanngo.org/page/3/">3</a><a href="https://blog.kokanngo.org/page/4/">4</a><a href="https://blog.kokanngo.org/page/5/">5</a><a href="https://blog.kokanngo.org/page/6/">6</a><a href="https://blog.kokanngo.org/page/7/">7</a><a href="https://blog.kokanngo.org/page/8/">8</a><a href="https://blog.kokanngo.org/page/9/">9</a><a href="https://blog.kokanngo.org/page/10/">10</a><a href="https://blog.kokanngo.org/page/11/">11</a><a href="https://blog.kokanngo.org/page/12/">12</a><a href="https://blog.kokanngo.org/page/13/">13</a><a href="https://blog.kokanngo.org/page/14/">14</a><a href="https://blog.kokanngo.org/page/15/">15</a><a href="https://blog.kokanngo.org/page/2/" class="next">Next <i class="fas fa-chevron-right"></i></a></div></section>
+
+
+
+
+
+
+
+<!-- ===== FOOTER ===== -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+  </main>
+
+<!-- Footer -->
+  <footer class="footer-section">
+    <div class="section-container">
+      <div class="footer-grid">
+        <div class="footer-logo-box">
+          <img src="assets/images/header/footer-logo.png" alt="Kokan NGO Logo">
+          <a href="donation.html" class="footer-donate">
+            <span>Donate Now</span>
+            <i class="fa-solid fa-heart"></i>
+          </a>
+        </div>
+
+        <div class="footer-col">
+          <h3>Our Policies</h3>
+          <ul>
+            <li><a href="privacy_policy.html">Privacy Policy</a></li>
+            <li><a href="terms_condition.html">Terms &amp; Condition</a></li>
+            <li><a href="refund_cancellation.html">Refund &amp; Cancellation</a></li>
+            <li><a href="disclaimer.html">Disclaimer</a></li>
+            <li><a href="donor_privacy_policy.html">Donor Privacy Policy</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="blogs.html">Blogs</a></li>
+            <li><a href="compliance.html">Compliance</a></li>
+            <li><a href="annual-report.html">Annual Report</a></li>
+            <li><a href="kokan_kala_mahostav.html">14 Year Of Social Impact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Our Campaigns</h3>
+          <ul>
+            <li><a href="padyatra.html">PADyatra</a></li>
+            <li><a href="feed.html">Feed One Feed All</a></li>
+            <li><a href="access-to-justice.html">Access To Justice</a></li>
+            <li><a href="school_kit.html">School Kit</a></li>
+            <li><a href="blanket.html">Blanket</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <hr class="footer-divider">
+
+      <p class="notice">
+        <strong>Caution Notice:</strong> It has come to our attention that certain unauthorized individuals and entities are falsely claiming affiliation with Kokan NGO India. Please be advised that Kokan NGO India does not operate any investment or trading platforms, does not solicit funds for such purposes, and never requests confidential information through unofficial channels. We disclaim responsibility for losses resulting from such fraudulent misrepresentation.
+      </p>
+
+      <hr class="footer-divider">
+
+      <div class="footer-bottom">
+        <p class="copyright">© Copyright 2026 Kokan NGO India. All Rights Reserved.</p>
+
+        <div class="social-icons">
+          <a href="https://www.linkedin.com/sharing/share-offsite/?url=https://www.kokanngo.org/" target="_blank" rel="noopener" class="icon-svg" aria-label="LinkedIn">
+            <i class="fa-brands fa-linkedin-in"></i>
+          </a>
+          <a href="https://www.instagram.com/kokanngo_india/" target="_blank" rel="noopener" class="icon-svg" aria-label="Instagram">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+          <a href="https://www.whatsapp.com/channel/0029VaBvSvYAO7RR2uVrHL2k" target="_blank" rel="noopener" class="icon-svg" aria-label="WhatsApp">
+            <i class="fa-brands fa-whatsapp"></i>
+          </a>
+          <a href="https://www.youtube.com/@kokanngoindia?sub_confirmation=1" target="_blank" rel="noopener" class="icon-svg" aria-label="YouTube">
+            <i class="fa-brands fa-youtube"></i>
+          </a>
+          <a href="https://www.facebook.com/Kokanngo.org" target="_blank" rel="noopener" class="icon-svg" aria-label="Facebook">
+            <i class="fa-brands fa-facebook-f"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Widgets -->
+  <a href="https://wa.me/7709585110" target="_blank" rel="noopener" class="whatsapp-float" aria-label="Chat on WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <a href="#" class="back-top" id="backTop" aria-label="Back to top">
+    <i class="fa-solid fa-chevron-up"></i>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>

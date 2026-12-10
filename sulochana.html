@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title></title>
+  <link rel="icon" type="image/png" href="assets/images/header/cropped-Logo-1.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/sulochana.css">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    /* Ensure shared header & footer stay consistent over page-specific CSS */
+    .subpage-content { min-height: 55vh; }
+    .subpage-content img { max-width: 100%; height: auto; }
+  </style>
+</head>
+<body>
+<!-- Header -->
+  <header class="site-header">
+    <!-- Top Utility Bar -->
+    <div class="top-bar">
+      <div class="container top-bar-inner">
+        <div class="top-left">
+          <span class="top-phone">
+            <i class="fa-solid fa-phone"></i>
+            <a href="tel:+9102249737396">+91-022 4973 7396</a>
+          </span>
+          <span class="top-sep">|</span>
+          <span class="top-email">
+            General Enquiry : <a href="mailto:admin@kokanngo.org">admin@kokanngo.org</a>
+          </span>
+          <span class="top-sep">|</span>
+          <a href="great_place_to_work.html" class="top-link">
+            <i class="fa-solid fa-briefcase"></i> For Job
+          </a>
+          <span class="top-sep">|</span>
+          <a href="csrpartnership.html" class="top-link">CSR &amp; Partnership</a>
+        </div>
+
+        <div class="top-right">
+          <div class="translate-widget">
+            <select id="languageSelect" aria-label="Language Translate Widget">
+              <option value="">Select Language</option>
+              <option value="as">Assamese</option>
+              <option value="bn">Bengali</option>
+              <option value="gu">Gujarati</option>
+              <option value="hi">Hindi</option>
+              <option value="kn">Kannada</option>
+              <option value="ml">Malayalam</option>
+              <option value="mr">Marathi</option>
+              <option value="or">Odia (Oriya)</option>
+              <option value="pa">Punjabi (Gurmukhi)</option>
+              <option value="sa">Sanskrit</option>
+              <option value="ta">Tamil</option>
+              <option value="te">Telugu</option>
+              <option value="ur">Urdu</option>
+            </select>
+            <div class="translate-powered">
+              Powered by <span class="g-blue">G</span><span class="g-red">o</span><span class="g-yellow">o</span><span class="g-blue">g</span><span class="g-green">l</span><span class="g-red">e</span> <strong>Translate</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Navbar -->
+    <div class="navbar-wrap">
+      <div class="container navbar-inner">
+        <a href="index.html" class="logo-link">
+          <img class="logo-icon" src="assets/images/header/logo-he.webp" alt="Logo">
+        </a>
+
+        <div class="nav-backdrop" id="navBackdrop"></div>
+
+        <nav id="navMenu" class="nav-menu" aria-label="Main Navigation">
+          <div class="mobile-nav-header">
+            <img src="assets/images/header/logo-he.webp" alt="Kokan NGO Logo">
+            <button type="button" class="nav-close" id="navClose" aria-label="Close Menu">
+              <i class="fa-solid fa-xmark"></i>
+            </button>
+          </div>
+
+          <a href="index.html" class="nav-link">Home</a>
+
+          <!-- Who We Are -->
+          <div class="dropdown">
+            <a href="aboutus.html" class="nav-link dropdown-toggle-link">
+              <span>Who We Are</span>
+              <i class="fa-solid fa-chevron-down"></i>
+            </a>
+            <div class="dropdown-menu">
+              <div class="sub-dropdown">
+                <a href="aboutus.html" class="sub-toggle-link">
+                  <span>About Us</span>
+                  <i class="fa-solid fa-chevron-right"></i>
+                </a>
+                <div class="sub-dropdown-menu">
+                  <a href="aboutus.html">Reach &amp; Presence</a>
+                  <a href="journey.html">Journey</a>
+                  <a href="vision_mission.html">Vision / Mission</a>
+                  <a href="board_trustee.html">Board of Trustee</a>
+                </div>
+              </div>
+              <a href="certificates.html">Certificate</a>
+              <a href="recognition.html">Recognition</a>
+              <a href="accreditataion.html">Accreditation</a>
+              <a href="contactus.html">Contact us</a>
+              <a href="bank_details.html">Bank Details</a>
+            </div>
+          </div>
+
+          <!-- Programs -->
+          <div class="dropdown">
+            <a href="education.html" class="nav-link dropdown-toggle-link">
+              <span>Programs</span>
+              <i class="fa-solid fa-chevron-down"></i>
+            </a>
+            <div class="dropdown-menu">
+              <div class="sub-dropdown">
+                <a href="education.html" class="sub-toggle-link">
+                  <span>Education Support Program</span>
+                  <i class="fa-solid fa-chevron-right"></i>
+                </a>
+                <div class="sub-dropdown-menu">
+                  <a href="school_kit.html">School Kit</a>
+                  <a href="scholarship_program.html">Scholarship</a>
+                  <a href="recycle.html">Let's Recycle</a>
+                </div>
+              </div>
+
+              <div class="sub-dropdown">
+                <a href="orphanage.html" class="sub-toggle-link">
+                  <span>Orphanage Support Program</span>
+                  <i class="fa-solid fa-chevron-right"></i>
+                </a>
+                <div class="sub-dropdown-menu">
+                  <a href="premalaya_adoption_centre.html">Adoption Center</a>
+                  <a href="orphanage.html">Unicorn - CDC</a>
+                  <div class="sub-dropdown">
+                    <a href="saksham.html" class="sub-toggle-link">
+                      <span>Saksham</span>
+                      <i class="fa-solid fa-chevron-right"></i>
+                    </a>
+                    <div class="sub-dropdown-menu">
+                      <a href="sakshampartners.html">Saksham Partner</a>
+                      <a href="donate_in_kind.html">Donate In Kind</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <a href="village_development_program.html">Village Development Program</a>
+
+              <div class="sub-dropdown">
+                <a href="medical.html" class="sub-toggle-link">
+                  <span>Medical Support Program</span>
+                  <i class="fa-solid fa-chevron-right"></i>
+                </a>
+                <div class="sub-dropdown-menu">
+                  <a href="emergency-cases.html">Emergency Cases</a>
+                  <a href="successfull-cases.html">Successfull Cases</a>
+                  <a href="sulochana.html">Sulochana</a>
+                  <a href="#">HIV and Aids</a>
+                </div>
+              </div>
+
+              <a href="wash.html">WaSH Program</a>
+
+              <div class="sub-dropdown">
+                <a href="#" class="sub-toggle-link">
+                  <span>Humanitarian</span>
+                  <i class="fa-solid fa-chevron-right"></i>
+                </a>
+                <div class="sub-dropdown-menu">
+                  <a href="feed.html">Feed One Feed All</a>
+                  <div class="sub-dropdown">
+                    <a href="relief.html" class="sub-toggle-link">
+                      <span>Relief Program</span>
+                      <i class="fa-solid fa-chevron-right"></i>
+                    </a>
+                    <div class="sub-dropdown-menu">
+                      <a href="punjab_floods.html">Punjab Flood Relief</a>
+                      <a href="mandi_himachal_flood.html">Mandi Flood Relief</a>
+                      <a href="flood_relief.html">Wayanad Flood Relief</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <a href="access-to-justice.html">Access to Justice</a>
+            </div>
+          </div>
+
+          <!-- Get Involved -->
+          <div class="dropdown">
+            <a href="great_place_to_work.html" class="nav-link dropdown-toggle-link">
+              <span>Get Involved</span>
+              <i class="fa-solid fa-chevron-down"></i>
+            </a>
+            <div class="dropdown-menu">
+              <a href="great_place_to_work.html">Join Us</a>
+              <div class="sub-dropdown">
+                <a href="#" class="sub-toggle-link">
+                  <span>Partners</span>
+                  <i class="fa-solid fa-chevron-right"></i>
+                </a>
+                <div class="sub-dropdown-menu">
+                  <a href="implementing_partners.html">Implementing Partners</a>
+                  <a href="sakshampartners.html">NGO Partners</a>
+                  <a href="csrpartnership.html">CSR Partners</a>
+                  <a href="#">Public sector Partners</a>
+                </div>
+              </div>
+
+              <div class="sub-dropdown">
+                <a href="#" class="sub-toggle-link">
+                  <span>Campaigns</span>
+                  <i class="fa-solid fa-chevron-right"></i>
+                </a>
+                <div class="sub-dropdown-menu">
+                  <a href="school_kit.html">School Kit</a>
+                  <a href="padyatra.html">PADyatra</a>
+                  <a href="scholarship_program.html">Scholarship</a>
+                  <a href="feed.html">Feed One Feed All</a>
+                  <a href="blanket.html">Blanket</a>
+                  <a href="christmas.html">Christmas</a>
+                  <a href="best_bappa_of_the_year.html">Best Bappa of the Year</a>
+                </div>
+              </div>
+
+              <div class="sub-dropdown">
+                <a href="#" class="sub-toggle-link">
+                  <span>Ways to Give</span>
+                  <i class="fa-solid fa-chevron-right"></i>
+                </a>
+                <div class="sub-dropdown-menu">
+                  <a href="gift_in_kind.html">Gift In Kind</a>
+                  <a href="corporate_partnership.html">Corporate Partnership</a>
+                  <a href="foreign_contribution-fcra.html">Foreign Contribution</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <a href="https://forms.gle/HX1ErjrcfCEZZrsv5" target="_blank" rel="noopener" class="nav-link tax-pill">
+            For 10BD/80G
+          </a>
+
+          <a href="saksham.html" class="nav-badge-link">
+            <img src="assets/images/header/saksham-header.webp" alt="Saksham" class="saksham-badge-img">
+          </a>
+
+          <a href="csr.html" class="nav-badge-link">
+            <img src="assets/images/header/csr.webp" alt="CSR" class="csr-badge-img">
+          </a>
+        </nav>
+
+        <div class="nav-actions">
+          <a href="donation.html" class="donate-btn">
+            <span class="donate-heart"><i class="fa-solid fa-heart"></i></span>
+            <span>Donate Now</span>
+          </a>
+          <button type="button" class="menu-toggle" id="menuToggle" aria-label="Open Navigation Menu">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="subpage-content">
+
+  
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 0 0" width="0" height="0" focusable="false" role="none" style="visibility: hidden; position: absolute; left: -9999px; overflow: hidden;" ><defs><filter id="wp-duotone-dark-grayscale"><feColorMatrix color-interpolation-filters="sRGB" type="matrix" values=" .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 " /><feComponentTransfer color-interpolation-filters="sRGB" ><feFuncR type="table" tableValues="0 0.49803921568627" /><feFuncG type="table" tableValues="0 0.49803921568627" /><feFuncB type="table" tableValues="0 0.49803921568627" /><feFuncA type="table" tableValues="1 1" /></feComponentTransfer><feComposite in2="SourceGraphic" operator="in" /></filter></defs></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 0 0" width="0" height="0" focusable="false" role="none" style="visibility: hidden; position: absolute; left: -9999px; overflow: hidden;" ><defs><filter id="wp-duotone-grayscale"><feColorMatrix color-interpolation-filters="sRGB" type="matrix" values=" .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 " /><feComponentTransfer color-interpolation-filters="sRGB" ><feFuncR type="table" tableValues="0 1" /><feFuncG type="table" tableValues="0 1" /><feFuncB type="table" tableValues="0 1" /><feFuncA type="table" tableValues="1 1" /></feComponentTransfer><feComposite in2="SourceGraphic" operator="in" /></filter></defs></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 0 0" width="0" height="0" focusable="false" role="none" style="visibility: hidden; position: absolute; left: -9999px; overflow: hidden;" ><defs><filter id="wp-duotone-purple-yellow"><feColorMatrix color-interpolation-filters="sRGB" type="matrix" values=" .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 " /><feComponentTransfer color-interpolation-filters="sRGB" ><feFuncR type="table" tableValues="0.54901960784314 0.98823529411765" /><feFuncG type="table" tableValues="0 1" /><feFuncB type="table" tableValues="0.71764705882353 0.25490196078431" /><feFuncA type="table" tableValues="1 1" /></feComponentTransfer><feComposite in2="SourceGraphic" operator="in" /></filter></defs></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 0 0" width="0" height="0" focusable="false" role="none" style="visibility: hidden; position: absolute; left: -9999px; overflow: hidden;" ><defs><filter id="wp-duotone-blue-red"><feColorMatrix color-interpolation-filters="sRGB" type="matrix" values=" .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 " /><feComponentTransfer color-interpolation-filters="sRGB" ><feFuncR type="table" tableValues="0 1" /><feFuncG type="table" tableValues="0 0.27843137254902" /><feFuncB type="table" tableValues="0.5921568627451 0.27843137254902" /><feFuncA type="table" tableValues="1 1" /></feComponentTransfer><feComposite in2="SourceGraphic" operator="in" /></filter></defs></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 0 0" width="0" height="0" focusable="false" role="none" style="visibility: hidden; position: absolute; left: -9999px; overflow: hidden;" ><defs><filter id="wp-duotone-midnight"><feColorMatrix color-interpolation-filters="sRGB" type="matrix" values=" .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 " /><feComponentTransfer color-interpolation-filters="sRGB" ><feFuncR type="table" tableValues="0 0" /><feFuncG type="table" tableValues="0 0.64705882352941" /><feFuncB type="table" tableValues="0 1" /><feFuncA type="table" tableValues="1 1" /></feComponentTransfer><feComposite in2="SourceGraphic" operator="in" /></filter></defs></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 0 0" width="0" height="0" focusable="false" role="none" style="visibility: hidden; position: absolute; left: -9999px; overflow: hidden;" ><defs><filter id="wp-duotone-magenta-yellow"><feColorMatrix color-interpolation-filters="sRGB" type="matrix" values=" .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 " /><feComponentTransfer color-interpolation-filters="sRGB" ><feFuncR type="table" tableValues="0.78039215686275 1" /><feFuncG type="table" tableValues="0 0.94901960784314" /><feFuncB type="table" tableValues="0.35294117647059 0.47058823529412" /><feFuncA type="table" tableValues="1 1" /></feComponentTransfer><feComposite in2="SourceGraphic" operator="in" /></filter></defs></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 0 0" width="0" height="0" focusable="false" role="none" style="visibility: hidden; position: absolute; left: -9999px; overflow: hidden;" ><defs><filter id="wp-duotone-purple-green"><feColorMatrix color-interpolation-filters="sRGB" type="matrix" values=" .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 " /><feComponentTransfer color-interpolation-filters="sRGB" ><feFuncR type="table" tableValues="0.65098039215686 0.40392156862745" /><feFuncG type="table" tableValues="0 1" /><feFuncB type="table" tableValues="0.44705882352941 0.4" /><feFuncA type="table" tableValues="1 1" /></feComponentTransfer><feComposite in2="SourceGraphic" operator="in" /></filter></defs></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 0 0" width="0" height="0" focusable="false" role="none" style="visibility: hidden; position: absolute; left: -9999px; overflow: hidden;" ><defs><filter id="wp-duotone-blue-orange"><feColorMatrix color-interpolation-filters="sRGB" type="matrix" values=" .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 " /><feComponentTransfer color-interpolation-filters="sRGB" ><feFuncR type="table" tableValues="0.098039215686275 1" /><feFuncG type="table" tableValues="0 0.66274509803922" /><feFuncB type="table" tableValues="0.84705882352941 0.41960784313725" /><feFuncA type="table" tableValues="1 1" /></feComponentTransfer><feComposite in2="SourceGraphic" operator="in" /></filter></defs></svg>
+                <!-- Preloader -->
+     <!--    <div class="preloader">
+            <div class="preloader__image"></div>
+        </div> -->
+        <!-- /.preloader -->
+<!-- Google Tag Manager (noscript) -->
+
+<!-- End Google Tag Manager (noscript) -->
+    <div id="page" class="site page-wrapper">
+  
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+
+
+
+
+<!--  -->
+
+
+
+
+	       
+
+ 
+
+<title>Sulochana � Cataract Initiative</title>
+  <!-- Font Awesome 5 (free) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- Google Font: Montserrat -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Bootstrap 5 (only grid + utilities, no conflict) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+<!-- ============================== -->
+<!-- PAGE WRAPPER -->
+<!-- ============================== -->
+
+<!-- BANNER -->
+<a href="donation.html">
+  <img src="assets/images/subpages/ffcff404_banner.webp" alt="Sulochana Cataract Initiative" class="banner-img">
+</a>
+
+<!-- ===== ABOUT SECTION ===== -->
+<section class="about-section">
+  <div class="container">
+    <div class="row">
+      <div class="col-12">
+        <div class="about-video_block">
+          <div class="row g-0 align-items-stretch">
+            <div class="col-md-6">
+              <div class="video-play-img h-100">
+                <img src="assets/images/subpages/d9651bf0_need.jpg" alt="Cataract care" class="img-fluid w-100 h-100" style="object-fit:cover;">
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="video-play-text">
+                <h2>Sulochana</h2>
+                <span>Clearing Vision, Changing Lives</span>
+                <p>
+                  Cataracts severely impair vision and, consequently, the quality of life for the elderly. As age advances, so does the likelihood of cataracts, clouding vision and complicating everyday tasks, undermining self-reliance and safety. Implementing a cataract program for seniors is crucial-it promises cost-effective surgeries to regain clear sight, mobility, and independence. This initiative not only curtails healthcare expenses linked to vision-induced mishaps but also promotes the mental well-being of seniors through active participation in community life. A dedicated cataract program is essential in averting blindness, nurturing autonomy, and improving the overall quality of life for our elders.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== OBJECTIVE (why-choose-block) ===== -->
+<section class="why-choose-block">
+  <div class="container">
+    <div class="objective-section">
+      <h2 class="section-title">Objective</h2>
+      <!-- <p class="section-sub">Our goals for a cataract-free future</p> -->
+      <div class="objective-grid">
+        <div class="objective-item"><i class="fas fa-check-circle"></i><span><span class="highlight">Improve Healthcare Access</span></span></div>
+        <div class="objective-item"><i class="fas fa-check-circle"></i><span><span class="highlight">Early Detection and Treatment</span></span></div>
+        <div class="objective-item"><i class="fas fa-check-circle"></i><span><span class="highlight">Promote preventive healthcare</span></span></div>
+        <div class="objective-item"><i class="fas fa-check-circle"></i><span><span class="highlight">Administer vaccines</span></span></div>
+        <div class="objective-item"><i class="fas fa-check-circle"></i><span><span class="highlight">Plan future interventions</span></span></div>
+        <div class="objective-item"><i class="fas fa-check-circle"></i><span><span class="highlight">Provide cataract surgeries</span></span></div>
+        <div class="objective-item"><i class="fas fa-check-circle"></i><span><span class="highlight">Enhance Quality of Life</span></span></div>
+        <div class="objective-item"><i class="fas fa-check-circle"></i><span><span class="highlight">Reduce falls and accidents</span></span></div>
+        <div class="objective-item"><i class="fas fa-check-circle"></i><span><span class="highlight">Reduce dependency</span></span></div>
+        <div class="objective-item"><i class="fas fa-check-circle"></i><span><span class="highlight">Educate</span></span></div>
+        <div class="objective-item"><i class="fas fa-check-circle"></i><span><span class="highlight">Establish a sustainable</span></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== IMPACT CAROUSEL ===== -->
+<div class="container my-4">
+  <div class="row scrollBox">
+    <div class="col-12">
+      <div class="d-flex align-items-center justify-content-between mb-3">
+        <h2 style="font-weight:700; color:#1e293b;">Impact</h2>
+        <div>
+          <a class="btn btn-success me-1" href="#carouselExample" data-bs-slide="prev"><i class="fas fa-chevron-left"></i></a>
+          <a class="btn btn-success" href="#carouselExample" data-bs-slide="next"><i class="fas fa-chevron-right"></i></a>
+        </div>
+      </div>
+      <div id="carouselExample" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+          <!-- slide 1 -->
+          <div class="carousel-item active">
+            <div class="row">
+              <div class="col-md-4"><div class="service-block"><img src="assets/images/subpages/13007124_health1.png" alt=""><h3>Enhances rural healthcare access significantly.</h3></div></div>
+              <div class="col-md-4"><div class="service-block"><img src="assets/images/subpages/0c75ea8c_health2.png" alt=""><h3>Enables early diagnosis and treatment.</h3></div></div>
+              <div class="col-md-4"><div class="service-block"><img src="assets/images/subpages/6ac909dd_health3.png" alt=""><h3>Promotes preventive health awareness.</h3></div></div>
+            </div>
+          </div>
+          <!-- slide 2 -->
+          <div class="carousel-item">
+            <div class="row">
+              <div class="col-md-4"><div class="service-block"><img src="assets/images/subpages/13007124_health1.png" alt=""><h3>Boosts immunization, prevents disease spread.</h3></div></div>
+              <div class="col-md-4"><div class="service-block"><img src="assets/images/subpages/0c75ea8c_health2.png" alt=""><h3>Strengthens the local healthcare system.</h3></div></div>
+              <div class="col-md-4"><div class="service-block"><img src="assets/images/subpages/6ac909dd_health3.png" alt=""><h3>Advocate for future health interventions.</h3></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== BEFORE / AFTER ===== -->
+<section class="st-before-after-section">
+  <div class="container">
+    <div class="st-section-heading st-style1">
+      <h2 class="st-section-heading-title">Before and after Cataract</h2>
+      <div class="st-section-heading-subtitle">
+        Before cataract surgery, vision is often blurred, colors are faded, and glare from lights is intense.<br>
+        After surgery, vision becomes clear, colors are vibrant, and glare is significantly reduced.
+      </div>
+    </div>
+    <div class="st-before-after">
+      <div class="st-after st-single-slide" style="background-image:url('assets/images/subpages/ec59506b_after.png');"></div>
+      <div class="st-before st-single-slide" style="background-image:url('assets/images/subpages/0559604b_before.png');"></div>
+      <div class="st-handle-before-after"><span></span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== DONATION TABLE ===== -->
+<section class="donation-table-wrap">
+  <div class="container">
+    <h2>Donation Plan</h2>
+    <div class="table-responsive">
+      <table class="eael-data-table">
+        <thead>
+          <tr>
+            <th>Sr No</th>
+            <th>Support for cause</th>
+            <th>Amount</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>1</td><td>Support 5 beneficiaries to restore eyesight</td><td>27,500</td><td><button class="donation-table-btn" data-bs-toggle="modal" data-bs-target="#exampleModal" onclick="setAmount(27500)">Donate Now</button></td></tr>
+          <tr><td>2</td><td>Support 2 people�s cataract surgery</td><td>11,000</td><td><button class="donation-table-btn" data-bs-toggle="modal" data-bs-target="#exampleModal" onclick="setAmount(11000)">Donate Now</button></td></tr>
+          <tr><td>3</td><td>Support for Spectacles for 25 people</td><td>12,475</td><td><button class="donation-table-btn" data-bs-toggle="modal" data-bs-target="#exampleModal" onclick="setAmount(12475)">Donate Now</button></td></tr>
+          <tr><td>4</td><td>Support for Spectacles for 45 people</td><td>22,455</td><td><button class="donation-table-btn" data-bs-toggle="modal" data-bs-target="#exampleModal" onclick="setAmount(22455)">Donate Now</button></td></tr>
+          <tr><td>5</td><td>Support health camp to detect cataracts early for 100 beneficiaries</td><td>47,800</td><td><button class="donation-table-btn" data-bs-toggle="modal" data-bs-target="#exampleModal" onclick="setAmount(47800)">Donate Now</button></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ===== STATS (EYE & VISION KOKAN) ===== -->
+<section class="about-sections">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-lg-6 order-2 order-lg-1">
+        <div class="sec-title">
+          <h2>The EYE &amp; Vision Kokan</h2>
+        </div>
+        <div class="text">
+          The Preventing Blindness from Cataracts initiative profoundly benefits seniors by providing life-changing cataract surgeries. These procedures restore clear vision, allowing the elderly to regain independence and engage in daily life with renewed vigor. Beyond physical sight, the initiative crucially enhances mental and emotional well-being, instilling confidence and dignity. Focused on a crucial health aspect, it empowers seniors to lead fulfilling lives, thereby enriching their experiences and contributing positively to community health. This project is a testament to the far-reaching impact of dedicated healthcare efforts on individual and societal levels.
+        </div>
+      </div>
+      <div class="col-lg-6 order-1 order-lg-2 mb-4 mb-lg-0">
+        <div class="row g-3">
+          <div class="col-6"><div class="counter-box"><div class="count-title">1627+</div><div class="count-text">Conducted rural health camps for cataracts</div></div></div>
+          <div class="col-6"><div class="counter-box"><div class="count-title">306</div><div class="count-text">Performed cataract surgeries, restoring eyesight</div></div></div>
+          <div class="col-6"><div class="counter-box"><div class="count-title">200</div><div class="count-text">Early cataracts were detected, preventing vision loss</div></div></div>
+          <div class="col-6"><div class="counter-box"><div class="count-title">150</div><div class="count-text">Educated communities on cataracts through awareness camps</div></div></div>
+          <div class="col-6"><div class="counter-box"><div class="count-title">40%</div><div class="count-text">Established sustainable care, reducing vision accidents</div></div></div>
+          <div class="col-6"><div class="counter-box"><div class="count-title">60%</div><div class="count-text">Empowered local healthcare workers, boosting vaccinations</div></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SARKAAR � BAZAAR � SAMAAJ ===== -->
+<section class="pricing-section">
+  <div class="container">
+    <div class="sec-titles text-center">
+      <h2>How Program will Contribute to Sarkaar, Bazzar &amp; Samaaj</h2>
+    </div>
+
+    <!-- desktop version (visible >1199) -->
+    <div class="desktopabout">
+      <div class="row">
+        <div class="col-lg-4 col-md-6 mb-4"><div class="pricing-block"><div class="inner-box"><div class="icon-box"><div class="icon-outer"><img src="assets/images/subpages/5232bc96_sarkar.png" alt="Sarkaar"></div></div><div class="price-box"><h4 class="price">Sarkaar</h4></div><ul class="features"><li>This will help the government institution to achieve the National Programme for Control of Blindness.</li><li>Ensures accessible, affordable, and quality health care for rural communities, reinforcing the National Rural Health Mission.</li><li>School programs and wall paintings boost health awareness.</li></ul></div></div></div>
+        <div class="col-lg-4 col-md-6 mb-4"><div class="pricing-block"><div class="inner-box"><div class="icon-box"><div class="icon-outer"><img src="assets/images/subpages/6f5902a7_bazar.png" alt="Bazaar"></div></div><div class="price-box"><h4 class="price">Bazaar</h4></div><ul class="features"><li>Medical camps and cataract operations can boost sales for local vendors as attendees look out for refreshments.</li><li>Networking with the community and organizers during these events can open doors for future collaborations.</li><li>Such events can boost economic growth in rural areas, positively impacting local vendors and businesses.</li></ul></div></div></div>
+        <div class="col-lg-4 col-md-6 mb-4"><div class="pricing-block"><div class="inner-box"><div class="icon-box"><div class="icon-outer"><img src="assets/images/subpages/a0a2cce6_samaaj.png" alt="Samaaj"></div></div><div class="price-box"><h4 class="price">Samaaj</h4></div><ul class="features"><li>Local Employment will get benefitted, Volunteers are getting opportunity to serve the society and learnings.</li><li>School children�s, Teachers are getting awareness on Health & Hygiene.</li><li>More than 1200 will get the vision & more than 5000 Rural beneficiaries will access Eye check-up facility at their Villages.</li></ul></div></div></div>
+      </div>
+    </div>
+
+    <!-- mobile version (visible <1200) -->
+    <div class="mobileabout">
+      <div class="row">
+        <div class="col-md-6 col-sm-12 mb-4"><div class="pricing-block"><div class="inner-box"><div class="icon-box"><div class="icon-outer"><img src="assets/images/subpages/5232bc96_sarkar.png" alt="Sarkaar"></div></div><div class="price-box"><h4 class="price">Sarkaar</h4></div><ul class="features"><li>This will help Govt. Institution to achieve the National Programme for Control of Blindness.</li><li>This Program will provide accessible, affordable and quality health care to the rural population which help strengthening the National Rural Health Mission.</li><li>Health awareness program through school & Wall painting will help spread awareness on healthy habits.</li></ul></div></div></div>
+        <div class="col-md-6 col-sm-12 mb-4"><div class="pricing-block"><div class="inner-box"><div class="icon-box"><div class="icon-outer"><img src="assets/images/subpages/6f5902a7_bazar.png" alt="Bazaar"></div></div><div class="price-box"><h4 class="price">Bazaar</h4></div><ul class="features"><li>Local vendors, such as food stalls or market sellers, can experience a surge in customers during medical camps and cataract operations as attendees often require refreshments or snacks.</li><li>Building relationships within the community and with event organizers can lead to future collaboration opportunities and increased visibility for their businesses.</li><li>The presence of medical camps and cataract operations can stimulate economic activity in rural areas, benefiting local vendors and businesses.</li></ul></div></div></div>
+        <div class="col-md-6 col-sm-12 mb-4"><div class="pricing-block"><div class="inner-box"><div class="icon-box"><div class="icon-outer"><img src="assets/images/subpages/a0a2cce6_samaaj.png" alt="Samaaj"></div></div><div class="price-box"><h4 class="price">Samaaj</h4></div><ul class="features"><li>Local Employment will get benefitted, Volunteers are getting opportunity to serve the society and learnings.</li><li>School children�s, Teachers are getting awareness on Health & Hygiene.</li><li>More than 1200 will get the vision & more than 5000 Rural beneficiaries will access Eye check-up facility at their Villages.</li></ul></div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== DONATION MODAL ===== -->
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header border-0 pb-0">
+        <h5 class="modal-title fw-bold">Donate Now</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <form action="#" method="get" data-frontend-only="true" onsubmit="return validateForm()">
+          <div class="mb-3">
+            <input type="text" class="form-control" name="donation_amount" placeholder="Amount *" id="amountInput" required>
+            <div class="paymentalert text-danger small mt-1"></div>
+          </div>
+          <div class="row g-3">
+            <div class="col-md-6"><input type="text" class="form-control" id="name" name="name" placeholder="Name *" required></div>
+            <div class="col-md-6"><input type="email" class="form-control" id="email" name="email" placeholder="Email *" required></div>
+            <div class="col-md-6"><input type="text" class="form-control" id="phone" name="phone" maxlength="10" placeholder="Mobile *" required></div>
+            <div class="col-md-6"><input type="text" class="form-control" name="pan_no" placeholder="Pan no / Adhar no **"></div>
+            <div class="col-12"><input type="text" class="form-control" name="address" placeholder="Address *" required></div>
+          </div>
+          <div class="modal-footer mt-4">
+            <input type="submit" value="Donate Now" class="btnn w-100" id="donationBtn">
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== SCRIPTS ===== -->
+
+
+
+
+
+
+
+
+
+
+
+
+  </div>
+      <!-- #page -->
+
+
+
+
+
+
+
+
+
+
+
+
+<!--   Unlimited Elements Scripts  --> 
+
+
+          
+
+
+
+
+
+
+   
+
+  </main>
+
+<!-- Footer -->
+  <footer class="footer-section">
+    <div class="section-container">
+      <div class="footer-grid">
+        <div class="footer-logo-box">
+          <img src="assets/images/header/footer-logo.png" alt="Kokan NGO Logo">
+          <a href="donation.html" class="footer-donate">
+            <span>Donate Now</span>
+            <i class="fa-solid fa-heart"></i>
+          </a>
+        </div>
+
+        <div class="footer-col">
+          <h3>Our Policies</h3>
+          <ul>
+            <li><a href="privacy_policy.html">Privacy Policy</a></li>
+            <li><a href="terms_condition.html">Terms &amp; Condition</a></li>
+            <li><a href="refund_cancellation.html">Refund &amp; Cancellation</a></li>
+            <li><a href="disclaimer.html">Disclaimer</a></li>
+            <li><a href="donor_privacy_policy.html">Donor Privacy Policy</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="blogs.html">Blogs</a></li>
+            <li><a href="compliance.html">Compliance</a></li>
+            <li><a href="annual-report.html">Annual Report</a></li>
+            <li><a href="kokan_kala_mahostav.html">14 Year Of Social Impact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Our Campaigns</h3>
+          <ul>
+            <li><a href="padyatra.html">PADyatra</a></li>
+            <li><a href="feed.html">Feed One Feed All</a></li>
+            <li><a href="access-to-justice.html">Access To Justice</a></li>
+            <li><a href="school_kit.html">School Kit</a></li>
+            <li><a href="blanket.html">Blanket</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <hr class="footer-divider">
+
+      <p class="notice">
+        <strong>Caution Notice:</strong> It has come to our attention that certain unauthorized individuals and entities are falsely claiming affiliation with Kokan NGO India. Please be advised that Kokan NGO India does not operate any investment or trading platforms, does not solicit funds for such purposes, and never requests confidential information through unofficial channels. We disclaim responsibility for losses resulting from such fraudulent misrepresentation.
+      </p>
+
+      <hr class="footer-divider">
+
+      <div class="footer-bottom">
+        <p class="copyright">© Copyright 2026 Kokan NGO India. All Rights Reserved.</p>
+
+        <div class="social-icons">
+          <a href="https://www.linkedin.com/sharing/share-offsite/?url=https://www.kokanngo.org/" target="_blank" rel="noopener" class="icon-svg" aria-label="LinkedIn">
+            <i class="fa-brands fa-linkedin-in"></i>
+          </a>
+          <a href="https://www.instagram.com/kokanngo_india/" target="_blank" rel="noopener" class="icon-svg" aria-label="Instagram">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+          <a href="https://www.whatsapp.com/channel/0029VaBvSvYAO7RR2uVrHL2k" target="_blank" rel="noopener" class="icon-svg" aria-label="WhatsApp">
+            <i class="fa-brands fa-whatsapp"></i>
+          </a>
+          <a href="https://www.youtube.com/@kokanngoindia?sub_confirmation=1" target="_blank" rel="noopener" class="icon-svg" aria-label="YouTube">
+            <i class="fa-brands fa-youtube"></i>
+          </a>
+          <a href="https://www.facebook.com/Kokanngo.org" target="_blank" rel="noopener" class="icon-svg" aria-label="Facebook">
+            <i class="fa-brands fa-facebook-f"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Widgets -->
+  <a href="https://wa.me/7709585110" target="_blank" rel="noopener" class="whatsapp-float" aria-label="Chat on WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <a href="#" class="back-top" id="backTop" aria-label="Back to top">
+    <i class="fa-solid fa-chevron-up"></i>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>

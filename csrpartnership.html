@@ -1,0 +1,947 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title></title>
+  <link rel="icon" type="image/png" href="assets/images/header/cropped-Logo-1.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/csrpartnership.css">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    /* Ensure shared header & footer stay consistent over page-specific CSS */
+    .subpage-content { min-height: 55vh; }
+    .subpage-content img { max-width: 100%; height: auto; }
+  </style>
+</head>
+<body>
+<!-- Header -->
+  <header class="site-header">
+    <!-- Top Utility Bar -->
+    <div class="top-bar">
+      <div class="container top-bar-inner">
+        <div class="top-left">
+          <span class="top-phone">
+            <i class="fa-solid fa-phone"></i>
+            <a href="tel:+9102249737396">+91-022 4973 7396</a>
+          </span>
+          <span class="top-sep">|</span>
+          <span class="top-email">
+            General Enquiry : <a href="mailto:admin@kokanngo.org">admin@kokanngo.org</a>
+          </span>
+          <span class="top-sep">|</span>
+          <a href="great_place_to_work.html" class="top-link">
+            <i class="fa-solid fa-briefcase"></i> For Job
+          </a>
+          <span class="top-sep">|</span>
+          <a href="csrpartnership.html" class="top-link">CSR &amp; Partnership</a>
+        </div>
+
+        <div class="top-right">
+          <div class="translate-widget">
+            <select id="languageSelect" aria-label="Language Translate Widget">
+              <option value="">Select Language</option>
+              <option value="as">Assamese</option>
+              <option value="bn">Bengali</option>
+              <option value="gu">Gujarati</option>
+              <option value="hi">Hindi</option>
+              <option value="kn">Kannada</option>
+              <option value="ml">Malayalam</option>
+              <option value="mr">Marathi</option>
+              <option value="or">Odia (Oriya)</option>
+              <option value="pa">Punjabi (Gurmukhi)</option>
+              <option value="sa">Sanskrit</option>
+              <option value="ta">Tamil</option>
+              <option value="te">Telugu</option>
+              <option value="ur">Urdu</option>
+            </select>
+            <div class="translate-powered">
+              Powered by <span class="g-blue">G</span><span class="g-red">o</span><span class="g-yellow">o</span><span class="g-blue">g</span><span class="g-green">l</span><span class="g-red">e</span> <strong>Translate</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Navbar -->
+    <div class="navbar-wrap">
+      <div class="container navbar-inner">
+        <a href="index.html" class="logo-link">
+          <img class="logo-icon" src="assets/images/header/logo-he.webp" alt="Logo">
+        </a>
+
+        <div class="nav-backdrop" id="navBackdrop"></div>
+
+        <nav id="navMenu" class="nav-menu" aria-label="Main Navigation">
+          <div class="mobile-nav-header">
+            <img src="assets/images/header/logo-he.webp" alt="Kokan NGO Logo">
+            <button type="button" class="nav-close" id="navClose" aria-label="Close Menu">
+              <i class="fa-solid fa-xmark"></i>
+            </button>
+          </div>
+
+          <a href="index.html" class="nav-link">Home</a>
+
+          <!-- Who We Are -->
+          <div class="dropdown">
+            <a href="aboutus.html" class="nav-link dropdown-toggle-link">
+              <span>Who We Are</span>
+              <i class="fa-solid fa-chevron-down"></i>
+            </a>
+            <div class="dropdown-menu">
+              <div class="sub-dropdown">
+                <a href="aboutus.html" class="sub-toggle-link">
+                  <span>About Us</span>
+                  <i class="fa-solid fa-chevron-right"></i>
+                </a>
+                <div class="sub-dropdown-menu">
+                  <a href="aboutus.html">Reach &amp; Presence</a>
+                  <a href="journey.html">Journey</a>
+                  <a href="vision_mission.html">Vision / Mission</a>
+                  <a href="board_trustee.html">Board of Trustee</a>
+                </div>
+              </div>
+              <a href="certificates.html">Certificate</a>
+              <a href="recognition.html">Recognition</a>
+              <a href="accreditataion.html">Accreditation</a>
+              <a href="contactus.html">Contact us</a>
+              <a href="bank_details.html">Bank Details</a>
+            </div>
+          </div>
+
+          <!-- Programs -->
+          <div class="dropdown">
+            <a href="education.html" class="nav-link dropdown-toggle-link">
+              <span>Programs</span>
+              <i class="fa-solid fa-chevron-down"></i>
+            </a>
+            <div class="dropdown-menu">
+              <div class="sub-dropdown">
+                <a href="education.html" class="sub-toggle-link">
+                  <span>Education Support Program</span>
+                  <i class="fa-solid fa-chevron-right"></i>
+                </a>
+                <div class="sub-dropdown-menu">
+                  <a href="school_kit.html">School Kit</a>
+                  <a href="scholarship_program.html">Scholarship</a>
+                  <a href="recycle.html">Let's Recycle</a>
+                </div>
+              </div>
+
+              <div class="sub-dropdown">
+                <a href="orphanage.html" class="sub-toggle-link">
+                  <span>Orphanage Support Program</span>
+                  <i class="fa-solid fa-chevron-right"></i>
+                </a>
+                <div class="sub-dropdown-menu">
+                  <a href="premalaya_adoption_centre.html">Adoption Center</a>
+                  <a href="orphanage.html">Unicorn - CDC</a>
+                  <div class="sub-dropdown">
+                    <a href="saksham.html" class="sub-toggle-link">
+                      <span>Saksham</span>
+                      <i class="fa-solid fa-chevron-right"></i>
+                    </a>
+                    <div class="sub-dropdown-menu">
+                      <a href="sakshampartners.html">Saksham Partner</a>
+                      <a href="donate_in_kind.html">Donate In Kind</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <a href="village_development_program.html">Village Development Program</a>
+
+              <div class="sub-dropdown">
+                <a href="medical.html" class="sub-toggle-link">
+                  <span>Medical Support Program</span>
+                  <i class="fa-solid fa-chevron-right"></i>
+                </a>
+                <div class="sub-dropdown-menu">
+                  <a href="emergency-cases.html">Emergency Cases</a>
+                  <a href="successfull-cases.html">Successfull Cases</a>
+                  <a href="sulochana.html">Sulochana</a>
+                  <a href="#">HIV and Aids</a>
+                </div>
+              </div>
+
+              <a href="wash.html">WaSH Program</a>
+
+              <div class="sub-dropdown">
+                <a href="#" class="sub-toggle-link">
+                  <span>Humanitarian</span>
+                  <i class="fa-solid fa-chevron-right"></i>
+                </a>
+                <div class="sub-dropdown-menu">
+                  <a href="feed.html">Feed One Feed All</a>
+                  <div class="sub-dropdown">
+                    <a href="relief.html" class="sub-toggle-link">
+                      <span>Relief Program</span>
+                      <i class="fa-solid fa-chevron-right"></i>
+                    </a>
+                    <div class="sub-dropdown-menu">
+                      <a href="punjab_floods.html">Punjab Flood Relief</a>
+                      <a href="mandi_himachal_flood.html">Mandi Flood Relief</a>
+                      <a href="flood_relief.html">Wayanad Flood Relief</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <a href="access-to-justice.html">Access to Justice</a>
+            </div>
+          </div>
+
+          <!-- Get Involved -->
+          <div class="dropdown">
+            <a href="great_place_to_work.html" class="nav-link dropdown-toggle-link">
+              <span>Get Involved</span>
+              <i class="fa-solid fa-chevron-down"></i>
+            </a>
+            <div class="dropdown-menu">
+              <a href="great_place_to_work.html">Join Us</a>
+              <div class="sub-dropdown">
+                <a href="#" class="sub-toggle-link">
+                  <span>Partners</span>
+                  <i class="fa-solid fa-chevron-right"></i>
+                </a>
+                <div class="sub-dropdown-menu">
+                  <a href="implementing_partners.html">Implementing Partners</a>
+                  <a href="sakshampartners.html">NGO Partners</a>
+                  <a href="csrpartnership.html">CSR Partners</a>
+                  <a href="#">Public sector Partners</a>
+                </div>
+              </div>
+
+              <div class="sub-dropdown">
+                <a href="#" class="sub-toggle-link">
+                  <span>Campaigns</span>
+                  <i class="fa-solid fa-chevron-right"></i>
+                </a>
+                <div class="sub-dropdown-menu">
+                  <a href="school_kit.html">School Kit</a>
+                  <a href="padyatra.html">PADyatra</a>
+                  <a href="scholarship_program.html">Scholarship</a>
+                  <a href="feed.html">Feed One Feed All</a>
+                  <a href="blanket.html">Blanket</a>
+                  <a href="christmas.html">Christmas</a>
+                  <a href="best_bappa_of_the_year.html">Best Bappa of the Year</a>
+                </div>
+              </div>
+
+              <div class="sub-dropdown">
+                <a href="#" class="sub-toggle-link">
+                  <span>Ways to Give</span>
+                  <i class="fa-solid fa-chevron-right"></i>
+                </a>
+                <div class="sub-dropdown-menu">
+                  <a href="gift_in_kind.html">Gift In Kind</a>
+                  <a href="corporate_partnership.html">Corporate Partnership</a>
+                  <a href="foreign_contribution-fcra.html">Foreign Contribution</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <a href="https://forms.gle/HX1ErjrcfCEZZrsv5" target="_blank" rel="noopener" class="nav-link tax-pill">
+            For 10BD/80G
+          </a>
+
+          <a href="saksham.html" class="nav-badge-link">
+            <img src="assets/images/header/saksham-header.webp" alt="Saksham" class="saksham-badge-img">
+          </a>
+
+          <a href="csr.html" class="nav-badge-link">
+            <img src="assets/images/header/csr.webp" alt="CSR" class="csr-badge-img">
+          </a>
+        </nav>
+
+        <div class="nav-actions">
+          <a href="donation.html" class="donate-btn">
+            <span class="donate-heart"><i class="fa-solid fa-heart"></i></span>
+            <span>Donate Now</span>
+          </a>
+          <button type="button" class="menu-toggle" id="menuToggle" aria-label="Open Navigation Menu">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="subpage-content">
+
+  
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 0 0" width="0" height="0" focusable="false" role="none" style="visibility: hidden; position: absolute; left: -9999px; overflow: hidden;" ><defs><filter id="wp-duotone-dark-grayscale"><feColorMatrix color-interpolation-filters="sRGB" type="matrix" values=" .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 " /><feComponentTransfer color-interpolation-filters="sRGB" ><feFuncR type="table" tableValues="0 0.49803921568627" /><feFuncG type="table" tableValues="0 0.49803921568627" /><feFuncB type="table" tableValues="0 0.49803921568627" /><feFuncA type="table" tableValues="1 1" /></feComponentTransfer><feComposite in2="SourceGraphic" operator="in" /></filter></defs></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 0 0" width="0" height="0" focusable="false" role="none" style="visibility: hidden; position: absolute; left: -9999px; overflow: hidden;" ><defs><filter id="wp-duotone-grayscale"><feColorMatrix color-interpolation-filters="sRGB" type="matrix" values=" .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 " /><feComponentTransfer color-interpolation-filters="sRGB" ><feFuncR type="table" tableValues="0 1" /><feFuncG type="table" tableValues="0 1" /><feFuncB type="table" tableValues="0 1" /><feFuncA type="table" tableValues="1 1" /></feComponentTransfer><feComposite in2="SourceGraphic" operator="in" /></filter></defs></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 0 0" width="0" height="0" focusable="false" role="none" style="visibility: hidden; position: absolute; left: -9999px; overflow: hidden;" ><defs><filter id="wp-duotone-purple-yellow"><feColorMatrix color-interpolation-filters="sRGB" type="matrix" values=" .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 " /><feComponentTransfer color-interpolation-filters="sRGB" ><feFuncR type="table" tableValues="0.54901960784314 0.98823529411765" /><feFuncG type="table" tableValues="0 1" /><feFuncB type="table" tableValues="0.71764705882353 0.25490196078431" /><feFuncA type="table" tableValues="1 1" /></feComponentTransfer><feComposite in2="SourceGraphic" operator="in" /></filter></defs></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 0 0" width="0" height="0" focusable="false" role="none" style="visibility: hidden; position: absolute; left: -9999px; overflow: hidden;" ><defs><filter id="wp-duotone-blue-red"><feColorMatrix color-interpolation-filters="sRGB" type="matrix" values=" .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 " /><feComponentTransfer color-interpolation-filters="sRGB" ><feFuncR type="table" tableValues="0 1" /><feFuncG type="table" tableValues="0 0.27843137254902" /><feFuncB type="table" tableValues="0.5921568627451 0.27843137254902" /><feFuncA type="table" tableValues="1 1" /></feComponentTransfer><feComposite in2="SourceGraphic" operator="in" /></filter></defs></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 0 0" width="0" height="0" focusable="false" role="none" style="visibility: hidden; position: absolute; left: -9999px; overflow: hidden;" ><defs><filter id="wp-duotone-midnight"><feColorMatrix color-interpolation-filters="sRGB" type="matrix" values=" .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 " /><feComponentTransfer color-interpolation-filters="sRGB" ><feFuncR type="table" tableValues="0 0" /><feFuncG type="table" tableValues="0 0.64705882352941" /><feFuncB type="table" tableValues="0 1" /><feFuncA type="table" tableValues="1 1" /></feComponentTransfer><feComposite in2="SourceGraphic" operator="in" /></filter></defs></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 0 0" width="0" height="0" focusable="false" role="none" style="visibility: hidden; position: absolute; left: -9999px; overflow: hidden;" ><defs><filter id="wp-duotone-magenta-yellow"><feColorMatrix color-interpolation-filters="sRGB" type="matrix" values=" .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 " /><feComponentTransfer color-interpolation-filters="sRGB" ><feFuncR type="table" tableValues="0.78039215686275 1" /><feFuncG type="table" tableValues="0 0.94901960784314" /><feFuncB type="table" tableValues="0.35294117647059 0.47058823529412" /><feFuncA type="table" tableValues="1 1" /></feComponentTransfer><feComposite in2="SourceGraphic" operator="in" /></filter></defs></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 0 0" width="0" height="0" focusable="false" role="none" style="visibility: hidden; position: absolute; left: -9999px; overflow: hidden;" ><defs><filter id="wp-duotone-purple-green"><feColorMatrix color-interpolation-filters="sRGB" type="matrix" values=" .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 " /><feComponentTransfer color-interpolation-filters="sRGB" ><feFuncR type="table" tableValues="0.65098039215686 0.40392156862745" /><feFuncG type="table" tableValues="0 1" /><feFuncB type="table" tableValues="0.44705882352941 0.4" /><feFuncA type="table" tableValues="1 1" /></feComponentTransfer><feComposite in2="SourceGraphic" operator="in" /></filter></defs></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 0 0" width="0" height="0" focusable="false" role="none" style="visibility: hidden; position: absolute; left: -9999px; overflow: hidden;" ><defs><filter id="wp-duotone-blue-orange"><feColorMatrix color-interpolation-filters="sRGB" type="matrix" values=" .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 " /><feComponentTransfer color-interpolation-filters="sRGB" ><feFuncR type="table" tableValues="0.098039215686275 1" /><feFuncG type="table" tableValues="0 0.66274509803922" /><feFuncB type="table" tableValues="0.84705882352941 0.41960784313725" /><feFuncA type="table" tableValues="1 1" /></feComponentTransfer><feComposite in2="SourceGraphic" operator="in" /></filter></defs></svg>
+                <!-- Preloader -->
+     <!--    <div class="preloader">
+            <div class="preloader__image"></div>
+        </div> -->
+        <!-- /.preloader -->
+<!-- Google Tag Manager (noscript) -->
+
+<!-- End Google Tag Manager (noscript) -->
+    <div id="page" class="site page-wrapper">
+  
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+
+
+
+
+<!--  -->
+
+
+
+
+	       
+
+ 
+
+
+      <!-- *csr page start* -->
+
+      
+     <a href="https://docs.google.com/forms/d/e/1FAIpQLSej05xZv_Pl0598nZAyfFeqDOhTmvf5mZaNIaFdWyD5atzVGw/viewform" target="_blank"> <img src="assets/images/subpages/e754bf8e_banner.webp" style="opacity: 1.1;width:1920px;height: 620px; cursor: pointer;"
+         ></a>
+      <div id="overlay" onclick="closeForm()"></div>
+      <div id="popupForm" >
+         <div class="close-btn" onclick="closeForm()">×</div>
+         <!-- <h2>Pop-up Form</h2> -->
+         <iframe
+            src="https://docs.google.com/forms/d/e/1FAIpQLSej05xZv_Pl0598nZAyfFeqDOhTmvf5mZaNIaFdWyD5atzVGw/viewform?embedded=true"
+            width="640" height="1126" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe>
+      </div>
+      
+      <section
+         class="csr elementor-section elementor-top-section elementor-element elementor-element-c9ae868 elementor-section-boxed elementor-section-height-default elementor-section-height-default"
+         data-id="c9ae868" data-element_type="section"
+         data-settings="{&quot;background_background&quot;:&quot;classic&quot;,&quot;_ha_eqh_enable&quot;:false}">
+         <div class="elementor-container elementor-column-gap-default">
+            <div
+               class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-19345b8"
+               data-id="19345b8" data-element_type="column">
+               <div class="elementor-widget-wrap elementor-element-populated">
+                  <div class="elementor-element elementor-element-6822433 elementor-widget elementor-widget-text-editor"
+                     data-id="6822433" data-element_type="widget" data-widget_type="text-editor.default">
+                     <div class="elementor-widget-container">
+                        
+                        <p class="csr-para">Kokan Kala Va Shikshan Vikas Sanstha is a non-profit organization that is
+                           deeply committed to the social and cultural development of the urban region in India.
+                           Established by a group of passionate individuals, Kokan NGO India has consistently demonstrated its
+                           ability to forge successful partnerships with leading corporate entities to drive sustainable
+                           change at the grassroots level.
+                        </p>
+                        <p class="csr-para">Kokan NGO India firmly believes that the corporate world can be a powerful ally in
+                           realizing its vision of empowering underserved communities. For over a decade, the
+                           organization has collaborated with more than 20 national and multinational brands, leveraging
+                           their Corporate Social Responsibility (CSR) initiatives to create lasting impact.
+                        </p>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </section>
+      <section class="section section-default mt-none mb-none patners">
+         <div class="container">
+            <h2 class="mb-sm">CSR <strong>Partners</strong></h2>
+            <strong>
+               <div class="row">
+                  <div class="col-sm-2 col-md-2 col-lg-2">
+                     <div class="square-holder">
+                        <img alt="" src="assets/images/subpages/b6774116_aci.png" />
+                     </div>
+                  </div>
+                  <div class="col-sm-2 col-md-2 col-lg-2">
+                     <div class="square-holder">
+                        <img alt="" src="assets/images/subpages/2d8372d9_MNGL.png" />
+                     </div>
+                  </div>
+                  <div class="col-sm-2 col-md-2 col-lg-2">
+                     <div class="square-holder">
+                        <img alt="" src="assets/images/subpages/62557dc5_sbi.png" />
+                     </div>
+                  </div>
+                  <div class="col-sm-2 col-md-2 col-lg-2">
+                     <div class="square-holder">
+                        <img alt="" src="assets/images/subpages/a25d3742_cummins.png" />
+                     </div>
+                  </div>
+                  <div class="col-sm-2 col-md-2 col-lg-2">
+                     <div class="square-holder">
+                        <img alt="" src="assets/images/subpages/da6eb79f_ongc.png" />
+                     </div>
+                  </div>
+                  <div class="col-sm-2 col-md-2 col-lg-2">
+                     <div class="square-holder">
+                        <img alt="" src="assets/images/subpages/6814c720_NG.png" />
+                     </div>
+                  </div>
+
+               </div>
+
+               <div class="row">
+                  <div class="col-sm-2 col-md-2 col-lg-2">
+                     <div class="square-holder">
+                        <img alt="" src="assets/images/subpages/d1155589_bal-vivah.png" />
+                     </div>
+                  </div>
+                  <div class="col-sm-2 col-md-2 col-lg-2">
+                     <div class="square-holder">
+                        <img alt="" src="assets/images/subpages/2483f40d_koach.png" />
+                     </div>
+                  </div>
+                  <div class="col-sm-2 col-md-2 col-lg-2">
+                     <div class="square-holder">
+                        <img alt="" src="assets/images/subpages/0714dfe7_hcl.png" />
+                     </div>
+                  </div>
+                  <div class="col-sm-2 col-md-2 col-lg-2">
+                     <div class="square-holder">
+                        <img alt="" src="assets/images/subpages/9848a1a7_sat.png" />
+                     </div>
+                  </div>
+                  <div class="col-sm-2 col-md-2 col-lg-2">
+                     <div class="square-holder">
+                        <img alt="" src="assets/images/subpages/5f19d7a3_arcil.png" />
+                     </div>
+                  </div>
+                  <div class="col-sm-2 col-md-2 col-lg-2">
+                     <div class="square-holder">
+                        <img alt="" src="assets/images/subpages/10e860c9_arkema.png" />
+                     </div>
+                  </div>
+                  <div class="row">
+                     <div class="col-sm-2 col-md-2 col-lg-2">
+                        <div class="square-holder">
+                           <img alt="" src="assets/images/subpages/0dc42f77_mastek.png" />
+                        </div>
+                     </div>
+                     <div class="col-sm-2 col-md-2 col-lg-2">
+                        <div class="square-holder">
+                           <img alt="" src="assets/images/subpages/3109c03b_ultra.png" />
+                        </div>
+                     </div>
+                     <div class="col-sm-2 col-md-2 col-lg-2">
+                        <div class="square-holder">
+                           <img alt="" src="assets/images/subpages/dd96b2ff_indian-oil.png" />
+                        </div>
+                     </div>
+                     <div class="col-sm-2 col-md-2 col-lg-2">
+                        <div class="square-holder">
+                           <img alt="" src="assets/images/subpages/ffbaa67d_kalyani.png" />
+                        </div>
+                     </div>
+                     <div class="col-sm-2 col-md-2 col-lg-2">
+                        <div class="square-holder">
+                           <img alt="" src="assets/images/subpages/4e3d8b66_dealeron.png" />
+                        </div>
+                     </div>
+                     <div class="col-sm-2 col-md-2 col-lg-2">
+                        <div class="square-holder">
+                           <!--<img alt="" src="assets/images/subpages/01f195b0_iss-stoke.png" style="margin-top: 70px;" />-->
+                           <img alt="" src="assets/images/subpages/6ca82a2e_nynas.webp" style="margin-top: 0px;" />
+
+                        </div>
+                     </div>
+                     <div class="col-sm-2 col-md-2 col-lg-2">
+                        <div class="square-holder">
+                           <img alt="" src="assets/images/subpages/5ea15f74_igus.png" style="width: 140px;"/>
+                        </div>
+                     </div>
+                     <div class="col-sm-2 col-md-2 col-lg-2">
+                        <div class="square-holder">
+                           <img alt="" src="assets/images/subpages/418f7ed2_hendrickson.png" style="width: 140px;"/>
+                        </div>
+                     </div>
+                     <div class="col-sm-2 col-md-2 col-lg-2">
+                        <div class="square-holder">
+                           <img alt="" src="assets/images/subpages/8fe7baf9_al.png" style="width: 140px;"/>
+                        </div>
+                     </div>
+                     <div class="col-sm-2 col-md-2 col-lg-2">
+                        <div class="square-holder">
+                           <img alt="" src="assets/images/subpages/987b1431_impex.png" style="width: 140px;"/>
+                        </div>
+                     </div>
+                     <div class="col-sm-2 col-md-2 col-lg-2">
+                        <div class="square-holder">
+                           <img alt="" src="assets/images/subpages/267ae845_rotary.png" style="width: 140px;"/>
+                        </div>
+                     </div>
+<div class="col-sm-2 col-md-2 col-lg-2">
+                        <div class="square-holder">
+                           <img alt="" src="assets/images/subpages/00936d78_pxil.png" />
+                        </div>
+                     </div>
+                  </div>
+
+               </div>
+            </strong>
+         </div>
+      </section>
+      <section class="ways-to-patners">
+         <h2 class="ways-heading"> WAYS TO PARTNER WITH US
+         </h2>
+         <div class="card__container">
+
+            <div class="card">
+               <div class="card__cover card__cover--one">
+               </div>
+               <div class="card__body">
+                  <div class="card__title">Corporate Partnership</div>
+                  <div class="card__desc">Kokan NGO India offers corporations the opportunity to channel their CSR funds
+                     towards meaningful social and cultural interventions in the rural region. By aligning their CSR
+                     goals with Kokan NGO India's diverse welfare projects, companies can ensure that their contributions are
+                     making a tangible difference in the lives of the communities they serve.
+                  </div>
+               </div>
+            </div>
+            <div class="card">
+               <div class="card__cover card__cover--two">
+               </div>
+               <div class="card__body">
+                  <div class="card__title">Employee Volunteering</div>
+                  <div class="card__desc"> Kokan NGO India encourages corporate partners to engage their employees in its
+                     development initiatives. This not only promotes a sense of ownership and purpose among the
+                     workforce but also strengthens the bond between the organization and the community it serves.</div>
+               </div>
+            </div>
+
+         </div>
+      </section>
+
+      <section>
+         <section class="helpful-area-three section-padding">
+            <div class="container">
+               <h3 class="line-bottom mt-0">Why Patners With Kokan NGO India
+               </h3>
+               <div class="row g-24">
+                  <div class="col-xl-4 col-md-4 col-lg-4">
+                     <div class="helpful-card wow fadeInUp" data-wow-delay="0.0s"
+                        style="visibility: visible; animation-delay: 0s; animation-name: fadeInUp;">
+                        <!-- <div class="helpful-card-icon">
+                           <img src="https://www.kokanngo.org/website/front-images/csrpartnership/outrated.png">
+                        </div> -->
+                        <div class="helpful-card-caption">
+                           <h4 class="caption-title">Presence and Outreach</h4>
+                           <p class="caption-para">Kokan NGO India has a strong presence in rural areas, positively impacting
+                              over 42068 people in 825 villages in India through grassroots initiatives and sustainable
+                              development programs.
+                           </p>
+
+                        </div>
+
+                     </div>
+                  </div>
+                  <div class="col-xl-4 col-md-4 col-lg-4">
+                     <div class="helpful-card wow fadeInUp" data-wow-delay="0.10s"
+                        style="visibility: visible; animation-delay: 0.1s; animation-name: fadeInUp;">
+                        <!-- <div class="helpful-card-icon">
+                           <i class="ri-24-hours-line"></i>
+                        </div> -->
+                        <div class="helpful-card-caption">
+                           <h4 class="caption-title">Governance and Efficiency</h4>
+                           <p class="caption-para">We maintain high standards of governance, transparency, and efficiency, supported 
+                           by like-minded, responsible, and ethical CSR partners who share our core values. 
+
+                           </p>
+
+                        </div>
+
+                     </div>
+                  </div>
+                  <div class="col-xl-4 col-md-4 col-lg-4">
+                     <div class="helpful-card wow fadeInUp" data-wow-delay="0.20s"
+                        style="visibility: visible; animation-delay: 0.2s; animation-name: fadeInUp;">
+                        <!-- <div class="helpful-card-icon">
+                           <i class="ri-exchange-dollar-line"></i>
+                        </div> -->
+                        <div class="helpful-card-caption">
+                           <h4 class="caption-title">Impact on Society</h4>
+                           <p class="caption-para">With more than a decade of experience, we have effectively directed
+                              resources to achieve Social Return on Investment and make a lasting positive impact in
+                              India.
+                           </p>
+
+                        </div>
+
+                     </div>
+                  </div>
+
+               </div>
+               <br>
+               <div class="row g-24">
+
+                  <div class="col-xl-6 col-md-6 col-lg-6">
+                     <div class="helpful-card wow fadeInUp" data-wow-delay="0.0s"
+                        style="visibility: visible; animation-delay: 0s; animation-name: fadeInUp;">
+                        <!-- <div class="helpful-card-icon">
+                           <i class="ri-hand-coin-line"></i>
+                        </div> -->
+                        <div class="helpful-card-caption">
+                           <h4 class="caption-title">Monitoring & Evaluation</h4>
+                           <p class="caption-para">We have a strong system to track progress, find areas for
+                              improvement, and make informed decisions based on accurate and reliable data.
+                           </p>
+                           <p class="caption-para">Collaborating with Kokan NGO India provides a clear strategic direction
+                              that leads to measurable and tangible outcomes. Our ongoing monitoring framework offers
+                              real-time insights, allowing for quick adjustments that enhance program delivery
+                              effectiveness. Kokan NGO India promotes iterative and reflective practices that improve learning
+                              and adaptability.
+
+
+                           </p>
+                           <p class="caption-para">This partnership encourages coordinated efforts at local, and
+                              national levels, ensuring that all actions are aligned and accountability is shared. The
+                              NGO's multi-level strategy guarantees transparency, efficient use of resources, and
+                              accountability among all stakeholders involved.
+
+
+
+                           </p>
+                           <p class="caption-para">By working with Kokan NGO India, organizations gain access to a structured,
+                              results-driven framework that supports impactful, sustainable, and well-monitored program
+                              success.
+
+
+
+
+                           </p>
+
+
+
+                        </div>
+
+                     </div>
+                  </div>
+                  <div class="col-xl-6 col-md-6 col-lg-6">
+                     <div class="helpful-card wow fadeInUp" data-wow-delay="0.10s"
+                        style="visibility: visible; animation-delay: 0.1s; animation-name: fadeInUp;">
+                        <!-- <div class="helpful-card-icon">
+                           <i class="ri-24-hours-line"></i>
+                        </div> -->
+                        <div class="helpful-card-caption">
+                           <h4 class="caption-title">Project Sustainability</h4>
+                           <p class="caption-para"> We Collaborating with Kokan NGO India provides a clear strategic direction
+                              that leads to measurable and tangible outcomes. Their ongoing monitoring framework offers
+                              real-time insights, allowing for quick adjustments that enhance program delivery
+                              effectiveness. Kokan NGO India promotes iterative and reflective practices that improve learning
+                              and adaptability.
+                           </p>
+                           <p class="caption-para">This partnership encourages coordinated efforts at local, national,
+                              and international levels, ensuring that all actions are aligned and accountability is
+                              shared. The NGO's multi-level strategy guarantees transparency, efficient use of
+                              resources, and accountability among all stakeholders involved.
+                           </p>
+                           <p class="caption-para">By working with Kokan NGO India, organizations gain access to a structured,
+                              results-driven framework that supports impactful, sustainable, and well-monitored program
+                              success.
+                           </p>
+                           <p class="caption-para">rate with CBO’s so that communities run and grow projects on their
+                              own. This creates a lasting sustainable positive impact and improves lives for many
+                              generations.</p>
+                        </div>
+
+                     </div>
+                  </div>
+                  <p class="points">By collaborating with Kokan NGO India, companies can meet their CSR goals while supporting
+                     sustainable development efforts that truly benefit the communities they serve.
+                  </p>
+
+               </div>
+            </div>
+         </section>
+      </section>
+      <!-- Service 4 - Bootstrap Brain Component -->
+
+      <!-- About 1 - Bootstrap Brain Component -->
+      <section class="py-3 py-md-5 key-advantage">
+         <div class="container">
+            <div class="row gy-3 gy-md-4 gy-lg-0 align-items-lg-center">
+               <div class="col-12 col-lg-6 col-xl-5">
+                  <img class="img-fluid rounded" loading="lazy"
+                     src="assets/images/subpages/9059fe8c_cs5.png" alt="About 1">
+               </div>
+               <div class="col-12 col-lg-6 col-xl-7">
+
+                  <div class="row justify-content-xl-center">
+                     <div class="col-12 col-xl-12">
+                        <h2 class="key-heading">Key Advantages of Partnering with Kokan NGO India </h2>
+                        <!-- <p class="lead fs-4 text-secondary mb-3">We help people to build incredible brands and superior
+                           products. Our perspective is to furnish outstanding captivating services.</p>
+                        <p class="mb-5">We are a fast-growing company, but we have never lost sight of our core values.
+                           We believe in collaboration, innovation, and customer satisfaction. We are always looking for
+                           new ways to improve our products and services.</p> -->
+                        <ul>
+                           <li><strong>Improve Brand Image:</strong> Strengthen your brand’s reputation by adopting
+                              responsible business practices that emphasize community development and environmental
+                              sustainability.</li>
+                           <li><strong>Involve Employees:</strong> Foster employee loyalty and satisfaction by engaging
+                              your staff in meaningful CSR initiatives. Empower them to make a direct impact on
+                              community welfare, creating a more fulfilling workplace.</li>
+                           <li><strong>Fulfill Stakeholder Expectations:</strong> Maintain transparency and
+                              accountability in CSR reporting. Our initiatives align with the values of our corporate
+                              partners and stakeholders, ensuring mutual growth and trust.</li>
+                           <li><strong>Ethical Responsibilities:</strong> Drive positive change by partnering with Kokan
+                              NGO. We commit to fair practices, integrity, and transparency in all our operations,
+                              setting a standard for ethical business conduct.</li>
+                        </ul>
+                        <!-- <div class="row gy-4 gy-md-0 gx-xxl-5X">
+                           <div class="col-12 col-md-6">
+                              <div class="advanatage">
+
+                                 <div>
+                                    <h2 class="key-points">1.Improve Brand Image</h2>
+                                    <p class="text-secondary mb-0 key-para"> Enhance your brand's reputation through
+                                       responsible
+                                       business practices focusing on community development and environmental
+                                       sustainability.
+                                    </p>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="col-12 col-md-6">
+                              <div class="">
+
+                                 <div>
+                                    <h2 class="key-points">2.Involve Employees</h2>
+                                    <p class="text-secondary mb-0 key-para">Increase employee loyalty and satisfaction
+                                       through
+                                       meaningful CSR initiatives that enable staff to directly contribute to community
+                                       welfare.
+
+                                    </p>
+                                 </div>
+                              </div>
+                           </div>
+                        </div> -->
+                        <br>
+                        <!-- <div class="row gy-4 gy-md-0 gx-xxl-5X">
+                           <div class="col-12 col-md-6">
+                              <div class="">
+
+                                 <div>
+                                    <h2 class="key-points">3.Fulfill Stakeholder Expectations</h2>
+                                    <p class="text-secondary mb-0 key-para"> We ensure transparency and accountability
+                                       in our CSR reporting, aligning our values with those of our corporate partners
+                                       and stakeholders.
+
+                                    </p>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="col-12 col-md-6">
+                              <div class="">
+
+                                 <div>
+                                    <h2 class="key-points">4.Ethical responsibilities</h2>
+                                    <p class="text-secondary mb-0 key-para">We inspire positive change. Partnering with
+                                       Kokan NGO means embracing fair practices, integrity, and transparency in every
+                                       aspect of our operations.
+
+
+                                    </p>
+                                 </div>
+                              </div>
+                           </div>
+                        </div> -->
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </section>
+
+      <!-- <section class="help">
+         <div class="container">
+            <div class="row align-items-center gutter-40">
+
+               <div class="col-12 col-lg-12 col-xxl-12">
+                  <div class="help__content">
+
+                     <h2 class="heading">Join Hands with Kokan NGO</h2>
+                     <p class="tagline">Kokan NGO is recognized as one of the leading NGOs for CSR projects, providing
+                        a unique opportunity for corporations to engage in impactful community development. Together, we
+                        can change lives and create a brighter future for underprivileged people all over India.
+                     </p>
+
+                     <div class="contact-container">
+                        <ul class="contact-ul">
+                           <li>
+                              <i class="fa fa-phone"></i>
+                              <a href="tel:9102249737396"><b>+91- 022 4973 7396</b></a>,
+
+                           </li>
+                           <li>
+                              <i class="fa-solid fa-envelope"></i>
+                              <a href="mailto:admin@kokanngo.org"><b>admin@kokanngo.org</b></a>
+                           </li>
+                        </ul>
+                     </div>
+
+
+                  </div>
+               </div>
+            </div>
+         </div>
+
+      </section> -->
+      <section class="cta-one">
+         <div class="container">
+            <div class="row gutter-y-30 align-items-center">
+               <div class="col-lg-12 wow fadeInUp animated" data-wow-duration="1500ms" data-wow-delay="00ms"
+                  style="visibility: visible; animation-duration: 1500ms; animation-delay: 0ms; animation-name: fadeInUp;">
+                  <div class="cta-one__content">
+                     <div class="sec-title">
+                        <h2 class="sec-title__title">Join Hands with Kokan NGO India
+                        </h2>
+                        <p>Kokan NGO India is recognized as one of the leading NGOs for CSR projects, providing a unique
+                           opportunity for corporations to engage in impactful community development. Together, we can
+                           change lives and create a brighter future for underprivileged people all over India.
+                        </p>
+                        <p> Discover how your organization can make a difference through effective CSR partnerships that
+                           emphasize social responsibility and sustainable development. Contact us today to find out how
+                           you can get involved!
+                        </p>
+                        <!-- /.sec-title__title -->
+                     </div><!-- /.sec-title -->
+                  </div><!-- /.cta-one__content -->
+               </div><!-- /.col-lg-8 -->
+
+            </div><!-- /.row gutter-y-30 -->
+         </div><!-- /.container -->
+
+      </section>
+      <!-- end page  -->
+
+
+
+
+
+
+
+
+
+  </div>
+      <!-- #page -->
+
+
+
+
+
+
+
+
+
+
+
+
+<!--   Unlimited Elements Scripts  --> 
+
+
+          
+
+
+
+
+
+
+   
+
+  </main>
+
+<!-- Footer -->
+  <footer class="footer-section">
+    <div class="section-container">
+      <div class="footer-grid">
+        <div class="footer-logo-box">
+          <img src="assets/images/header/footer-logo.png" alt="Kokan NGO Logo">
+          <a href="donation.html" class="footer-donate">
+            <span>Donate Now</span>
+            <i class="fa-solid fa-heart"></i>
+          </a>
+        </div>
+
+        <div class="footer-col">
+          <h3>Our Policies</h3>
+          <ul>
+            <li><a href="privacy_policy.html">Privacy Policy</a></li>
+            <li><a href="terms_condition.html">Terms &amp; Condition</a></li>
+            <li><a href="refund_cancellation.html">Refund &amp; Cancellation</a></li>
+            <li><a href="disclaimer.html">Disclaimer</a></li>
+            <li><a href="donor_privacy_policy.html">Donor Privacy Policy</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="blogs.html">Blogs</a></li>
+            <li><a href="compliance.html">Compliance</a></li>
+            <li><a href="annual-report.html">Annual Report</a></li>
+            <li><a href="kokan_kala_mahostav.html">14 Year Of Social Impact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Our Campaigns</h3>
+          <ul>
+            <li><a href="padyatra.html">PADyatra</a></li>
+            <li><a href="feed.html">Feed One Feed All</a></li>
+            <li><a href="access-to-justice.html">Access To Justice</a></li>
+            <li><a href="school_kit.html">School Kit</a></li>
+            <li><a href="blanket.html">Blanket</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <hr class="footer-divider">
+
+      <p class="notice">
+        <strong>Caution Notice:</strong> It has come to our attention that certain unauthorized individuals and entities are falsely claiming affiliation with Kokan NGO India. Please be advised that Kokan NGO India does not operate any investment or trading platforms, does not solicit funds for such purposes, and never requests confidential information through unofficial channels. We disclaim responsibility for losses resulting from such fraudulent misrepresentation.
+      </p>
+
+      <hr class="footer-divider">
+
+      <div class="footer-bottom">
+        <p class="copyright">© Copyright 2026 Kokan NGO India. All Rights Reserved.</p>
+
+        <div class="social-icons">
+          <a href="https://www.linkedin.com/sharing/share-offsite/?url=https://www.kokanngo.org/" target="_blank" rel="noopener" class="icon-svg" aria-label="LinkedIn">
+            <i class="fa-brands fa-linkedin-in"></i>
+          </a>
+          <a href="https://www.instagram.com/kokanngo_india/" target="_blank" rel="noopener" class="icon-svg" aria-label="Instagram">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+          <a href="https://www.whatsapp.com/channel/0029VaBvSvYAO7RR2uVrHL2k" target="_blank" rel="noopener" class="icon-svg" aria-label="WhatsApp">
+            <i class="fa-brands fa-whatsapp"></i>
+          </a>
+          <a href="https://www.youtube.com/@kokanngoindia?sub_confirmation=1" target="_blank" rel="noopener" class="icon-svg" aria-label="YouTube">
+            <i class="fa-brands fa-youtube"></i>
+          </a>
+          <a href="https://www.facebook.com/Kokanngo.org" target="_blank" rel="noopener" class="icon-svg" aria-label="Facebook">
+            <i class="fa-brands fa-facebook-f"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Widgets -->
+  <a href="https://wa.me/7709585110" target="_blank" rel="noopener" class="whatsapp-float" aria-label="Chat on WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <a href="#" class="back-top" id="backTop" aria-label="Back to top">
+    <i class="fa-solid fa-chevron-up"></i>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
